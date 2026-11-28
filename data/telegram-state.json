@@ -973,19 +973,18 @@
   "camIndex": 7,
   "vkVia": "photo",
   "featRecent": [
-    "globe",
     "playlist",
     "history",
     "tracks",
     "genres",
     "search",
     "telegram",
-    "android"
+    "android",
+    "rustore"
   ],
-  "featStyle": 8,
-  "featCta": 128,
+  "featStyle": 1,
+  "featCta": 129,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-11-28T18",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-11-28T19"
 }
