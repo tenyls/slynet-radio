@@ -303,7 +303,6 @@
     "ex-record-dream-pop"
   ],
   "news": [
-    "https://www.nme.com/news/music/pulp-announce-one-off-hometown-pop-up-at-hallamshire-hotel-to-celebrate-sheffield-walk-of-fame-3974262?utm_source=rss&utm_medium=rss&utm_campaign=pulp-announce-one-off-hometown-pop-up-at-hallamshire-hotel-to-celebrate-sheffield-walk-of-fame",
     "https://stereogum.com/2515286/the-number-ones-futures-wait-for-u-feat-drake-tems/columns/the-number-ones/",
     "https://www.intermedia.ru/news/407680",
     "https://www.rollingstone.com/music/music-news/chris-brown-2023-london-nightclub-assault-sentencing-1235647830/",
@@ -702,7 +701,8 @@
     "https://www.rollingstone.com/music/music-news/queen-latifah-thanksgiving-day-parade-1235664206/",
     "https://www.intermedia.ru/news/408388",
     "https://www.nme.com/news/music/damon-albarn-ian-mckellen-free-audio-tours-london-museum-3977218",
-    "https://www.nme.com/news/music/metallica-writing-new-music-soon-robert-trujillo-it-feels-right-3977213"
+    "https://www.nme.com/news/music/metallica-writing-new-music-soon-robert-trujillo-it-feels-right-3977213",
+    "https://www.rollingstone.com/music/music-news/flashback-mike-love-rages-at-the-1988-rock-hall-ceremony-197737/"
   ],
   "releases": [
     "1.0.6",
@@ -716,7 +716,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 4,
-  "lastNewsSource": "NME",
+  "lastNewsSource": "Rolling Stone",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -993,6 +993,5 @@
   "featCta": 132,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-11-29T16",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-11-29T17"
 }
