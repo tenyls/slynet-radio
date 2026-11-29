@@ -974,9 +974,10 @@
     "1793920096",
     "1793896897",
     "1793915837",
-    "1793919766"
+    "1793919766",
+    "1591582385"
   ],
-  "camIndex": 9,
+  "camIndex": 10,
   "vkVia": "photo",
   "featRecent": [
     "genres",
@@ -992,6 +993,5 @@
   "featCta": 132,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-11-29T14",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-11-29T15"
 }
