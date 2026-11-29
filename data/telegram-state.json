@@ -299,7 +299,8 @@
     "54b53ad4-56f4-4579-a08f-5d7ce1160f3a",
     "ex-record-dub",
     "979f5cb0-a052-456d-95e7-48d032aedd00",
-    "0b5ba280-1823-4b72-bd01-10e3efb2ac20"
+    "0b5ba280-1823-4b72-bd01-10e3efb2ac20",
+    "ex-record-dream-pop"
   ],
   "news": [
     "https://www.nme.com/news/music/pulp-announce-one-off-hometown-pop-up-at-hallamshire-hotel-to-celebrate-sheffield-walk-of-fame-3974262?utm_source=rss&utm_medium=rss&utm_campaign=pulp-announce-one-off-hometown-pop-up-at-hallamshire-hotel-to-celebrate-sheffield-walk-of-fame",
@@ -991,6 +992,5 @@
   "featCta": 131,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-11-29T12",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-11-29T13"
 }
