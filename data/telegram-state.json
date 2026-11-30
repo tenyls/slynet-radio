@@ -305,7 +305,6 @@
     "2b1b77a5-16d9-49eb-9359-38341f5674e4"
   ],
   "news": [
-    "https://stereogum.com/2515286/the-number-ones-futures-wait-for-u-feat-drake-tems/columns/the-number-ones/",
     "https://www.intermedia.ru/news/407680",
     "https://www.rollingstone.com/music/music-news/chris-brown-2023-london-nightclub-assault-sentencing-1235647830/",
     "https://www.intermedia.ru/news/407668",
@@ -704,7 +703,8 @@
     "https://www.intermedia.ru/news/408388",
     "https://www.nme.com/news/music/damon-albarn-ian-mckellen-free-audio-tours-london-museum-3977218",
     "https://www.nme.com/news/music/metallica-writing-new-music-soon-robert-trujillo-it-feels-right-3977213",
-    "https://www.rollingstone.com/music/music-news/flashback-mike-love-rages-at-the-1988-rock-hall-ceremony-197737/"
+    "https://www.rollingstone.com/music/music-news/flashback-mike-love-rages-at-the-1988-rock-hall-ceremony-197737/",
+    "https://www.billboard.com/music/rock/jimmy-barnes-behind-the-songs-tour-2027-australia-1236390726/"
   ],
   "releases": [
     "1.0.6",
@@ -718,7 +718,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 1,
-  "lastNewsSource": "Rolling Stone",
+  "lastNewsSource": "Billboard",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -996,6 +996,5 @@
   "featCta": 133,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-11-30T06",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-11-30T07"
 }
