@@ -306,7 +306,8 @@
     "ex-record-1980",
     "c1ca7ee1-2534-4188-ae4d-be40836b59b0",
     "6297d10b-e9a9-4f6b-8504-0aba01f646bd",
-    "ex-record-yo"
+    "ex-record-yo",
+    "cfb85c6c-76b4-11ea-b1cf-52543be04c81"
   ],
   "news": [
     "https://pitchfork.com/story/the-weeknd-debuts-hong-kong-in-hong-kong/",
@@ -1003,6 +1004,5 @@
   "featCta": 137,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-11-30T21",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-01T06"
 }
