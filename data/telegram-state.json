@@ -307,7 +307,8 @@
     "c1ca7ee1-2534-4188-ae4d-be40836b59b0",
     "6297d10b-e9a9-4f6b-8504-0aba01f646bd",
     "ex-record-yo",
-    "cfb85c6c-76b4-11ea-b1cf-52543be04c81"
+    "cfb85c6c-76b4-11ea-b1cf-52543be04c81",
+    "9d8e4e91-107a-4771-bf0f-e73786b5c2e6"
   ],
   "news": [
     "https://www.rollingstone.com/music/music-news/kesha-releases-backstabber-music-video-1235647866/",
@@ -1004,6 +1005,5 @@
   "featCta": 138,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-01T08",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-01T09"
 }
