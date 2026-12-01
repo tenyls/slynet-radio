@@ -309,7 +309,8 @@
     "ex-record-yo",
     "cfb85c6c-76b4-11ea-b1cf-52543be04c81",
     "9d8e4e91-107a-4771-bf0f-e73786b5c2e6",
-    "ex-record-rap"
+    "ex-record-rap",
+    "04315ab7-d06c-4ba0-b65b-c3a355027f27"
   ],
   "news": [
     "https://stereogum.com/2515588/chris-brown-avoids-jail-with-suspended-eight-month-sentence-for-london-nightclub-attack/news/",
@@ -1008,6 +1009,5 @@
   "featCta": 140,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-01T17",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-01T18"
 }
