@@ -312,7 +312,6 @@
     "ex-record-rap"
   ],
   "news": [
-    "https://stereogum.com/2515593/peter-gabriel-who-are-we-talking-to/music/",
     "https://stereogum.com/2515588/chris-brown-avoids-jail-with-suspended-eight-month-sentence-for-london-nightclub-attack/news/",
     "https://www.nme.com/news/music/patti-smith-dua-lipa-london-literature-festival-bread-of-angels-3974281?utm_source=rss&utm_medium=rss&utm_campaign=patti-smith-dua-lipa-london-literature-festival-bread-of-angels",
     "https://stereogum.com/2515584/the-national-members-john-legend-appearing-at-ohio-rallies-for-dr-amy-acton/news/",
@@ -711,7 +710,8 @@
     "https://www.billboard.com/culture/tv-film/masked-singer-britney-spears-coldplay-elvis-nights-toxic-clip-1236389908/",
     "https://www.intermedia.ru/news/408453",
     "https://www.intermedia.ru/news/408425",
-    "https://www.nme.com/news/music/fat-white-family-announce-surprise-intimate-london-shows-3977384"
+    "https://www.nme.com/news/music/fat-white-family-announce-surprise-intimate-london-shows-3977384",
+    "https://www.billboard.com/lists/biggest-record-label-stories-2026-umg-ai-clive-davis/"
   ],
   "releases": [
     "1.0.6",
@@ -725,7 +725,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 1,
-  "lastNewsSource": "NME",
+  "lastNewsSource": "Billboard",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1008,6 +1008,5 @@
   "featCta": 140,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-01T16",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-01T17"
 }
