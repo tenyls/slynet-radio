@@ -310,8 +310,6 @@
     "cfb85c6c-76b4-11ea-b1cf-52543be04c81"
   ],
   "news": [
-    "https://pitchfork.com/story/the-weeknd-debuts-hong-kong-in-hong-kong/",
-    "https://stereogum.com/2515567/aap-rocky-accused-of-plagiarizing-part-of-ai-assisted-shroom-clouds-video/news/",
     "https://www.rollingstone.com/music/music-news/kesha-releases-backstabber-music-video-1235647866/",
     "https://stereogum.com/2515593/peter-gabriel-who-are-we-talking-to/music/",
     "https://stereogum.com/2515588/chris-brown-avoids-jail-with-suspended-eight-month-sentence-for-london-nightclub-attack/news/",
@@ -709,7 +707,9 @@
     "https://www.billboard.com/music/rock/jimmy-barnes-behind-the-songs-tour-2027-australia-1236390726/",
     "https://www.intermedia.ru/news/408444",
     "https://www.intermedia.ru/news/408443",
-    "https://www.billboard.com/culture/tv-film/masked-singer-britney-spears-coldplay-elvis-nights-toxic-clip-1236389908/"
+    "https://www.billboard.com/culture/tv-film/masked-singer-britney-spears-coldplay-elvis-nights-toxic-clip-1236389908/",
+    "https://www.intermedia.ru/news/408453",
+    "https://www.intermedia.ru/news/408425"
   ],
   "releases": [
     "1.0.6",
@@ -723,7 +723,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 1,
-  "lastNewsSource": "Billboard",
+  "lastNewsSource": "InterMedia",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1004,6 +1004,5 @@
   "featCta": 137,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-01T06",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-01T07"
 }
