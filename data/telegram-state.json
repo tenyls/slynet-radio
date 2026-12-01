@@ -1008,5 +1008,6 @@
   "featCta": 140,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-01T16"
+  "lastAutoKey": "2026-12-01T16",
+  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
 }
