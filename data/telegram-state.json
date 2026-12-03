@@ -318,7 +318,8 @@
     "ex-fip-pop",
     "cd706e3b-e435-4e5a-bf8e-c0e2c5072de0",
     "97298e49-7279-4ab4-b24f-ab212ee4c59d",
-    "ex-record-tm"
+    "ex-record-tm",
+    "ad1ccf58-9748-4f2f-946e-11026b171ab7"
   ],
   "news": [
     "https://www.nme.com/news/music/heartworms-interview-guess-im-stuck-in-the-dark-new-album-interpol-bloc-party-tour-3974261?utm_source=rss&utm_medium=rss&utm_campaign=heartworms-interview-guess-im-stuck-in-the-dark-new-album-interpol-bloc-party-tour",
@@ -1022,6 +1023,5 @@
   "featCta": 147,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-03T12",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-03T13"
 }
