@@ -322,7 +322,6 @@
     "ad1ccf58-9748-4f2f-946e-11026b171ab7"
   ],
   "news": [
-    "https://www.nme.com/news/music/heartworms-interview-guess-im-stuck-in-the-dark-new-album-interpol-bloc-party-tour-3974261?utm_source=rss&utm_medium=rss&utm_campaign=heartworms-interview-guess-im-stuck-in-the-dark-new-album-interpol-bloc-party-tour",
     "https://stereogum.com/2515605/omnis-philip-frobos-announces-new-solo-album-taste-for-the-unsavory-hear-the-handoff-feat-gustafs-lydia-gammill/music/",
     "https://consequence.net/2026/10/sharon-osbourne-visits-ozzy-osbourne-grave-every-day/",
     "https://pitchfork.com/story/sophia-stel-is-going-on-the-greatest-tour-of-all-time/",
@@ -721,7 +720,8 @@
     "https://www.billboard.com/music/rb-hip-hop/snoop-dogg-christmas-all-star-special-1236393711/",
     "https://www.intermedia.ru/news/408518",
     "https://www.intermedia.ru/news/408515",
-    "https://www.nme.com/news/music/taylor-swift-welcomes-smaller-venues-theres-magic-to-them-3977636"
+    "https://www.nme.com/news/music/taylor-swift-welcomes-smaller-venues-theres-magic-to-them-3977636",
+    "https://www.billboard.com/music/music-news/kellie-pickler-david-archuleta-celebrity-family-feud-idol-1236393790/"
   ],
   "releases": [
     "1.0.6",
@@ -735,7 +735,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 1,
-  "lastNewsSource": "NME",
+  "lastNewsSource": "Billboard",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1024,6 +1024,5 @@
   "featCta": 148,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-03T16",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-03T17"
 }
