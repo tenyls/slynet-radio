@@ -219,6 +219,11 @@ export const AudioProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   // Живой эфир после паузы: iPhone рвёт соединение со станцией, старый поток «мёртвый» —
   // запоминаем, когда поставили на паузу, и при «▶» подключаемся заново
   const pausedAtRef = useRef(0);
+  // Пауза по инициативе пользователя (кнопка, шторка, экран блокировки, таймер сна) — тогда сами не продолжаем.
+  // Пауза не по нашей воле (звонок, Siri, пропал интернет) — после неё эфир продолжится сам.
+  const userPausedRef = useRef(true);
+  const interruptedRef = useRef(false);
+  const autoTriesRef = useRef(0);
   const resumeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const stallTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const previousVolumeRef = useRef<number>(0.85);
@@ -296,6 +301,9 @@ export const AudioProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       }
     };
     const handlePlaying = () => {
+      userPausedRef.current = false;
+      interruptedRef.current = false;
+      autoTriesRef.current = 0;
       startedRef.current = true;
       pausedAtRef.current = 0;
       clearStallTimer();
@@ -310,6 +318,7 @@ export const AudioProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       setError(null);
     };
     const handlePause = () => {
+      if (startedRef.current && !userPausedRef.current) interruptedRef.current = true;
       if (!pausedAtRef.current) pausedAtRef.current = Date.now();
       clearStallTimer();
       setIsPlaying(false);
@@ -561,6 +570,8 @@ export const AudioProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     if (!audioRef.current || !currentStation) return;
 
     if (isPlaying) {
+      userPausedRef.current = true;
+      interruptedRef.current = false;
       if (resumeTimerRef.current) clearTimeout(resumeTimerRef.current);
       resumeTimerRef.current = null;
       audioRef.current.pause();
@@ -569,6 +580,40 @@ export const AudioProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       resumeLive();
     }
   }, [isPlaying, currentStation, resumeLive]);
+
+  // Эфир прервался не по воле пользователя (звонок, будильник другого приложения, пропал интернет) —
+  // продолжаем сами: когда вернулась сеть, когда вернулись в приложение, и каждые 5 секунд (до 10 минут).
+  useEffect(() => {
+    const tryResume = () => {
+      if (userPausedRef.current || !interruptedRef.current) return;
+      if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
+      const a = audioRef.current;
+      if (!a || !streamUrlRef.current) return;
+      if (!a.paused && a.readyState >= 3) {
+        interruptedRef.current = false;
+        return;
+      }
+      if (resumeTimerRef.current) return; // уже подключаемся
+      if (autoTriesRef.current >= 120) return;
+      autoTriesRef.current += 1;
+      controlsRef.current.resumeLive();
+    };
+    const onVisible = () => {
+      if (document.visibilityState === 'visible') tryResume();
+    };
+    const iv = setInterval(tryResume, 5000);
+    window.addEventListener('online', tryResume);
+    window.addEventListener('focus', tryResume);
+    window.addEventListener('pageshow', tryResume);
+    document.addEventListener('visibilitychange', onVisible);
+    return () => {
+      clearInterval(iv);
+      window.removeEventListener('online', tryResume);
+      window.removeEventListener('focus', tryResume);
+      window.removeEventListener('pageshow', tryResume);
+      document.removeEventListener('visibilitychange', onVisible);
+    };
+  }, []);
 
   // Вернулись в приложение (iPhone: из фона или после блокировки) — если эфир «завис», переподключаемся
   useEffect(() => {
@@ -1204,6 +1249,13 @@ export const AudioProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   const failureRef = useRef<(st: Station, url: string, reason: string) => void>(() => {});
   failureRef.current = async (st: Station, url: string, reason: string) => {
     if (failingRef.current === st.stationuuid) return;
+    // Нет интернета у самого слушателя — станция не виновата: не прячем её и не листаем, продолжим, когда сеть вернётся
+    if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+      setIsLoading(false);
+      setError('Нет интернета — эфир продолжится, как только связь вернётся');
+      if (!userPausedRef.current) interruptedRef.current = true;
+      return;
+    }
     failingRef.current = st.stationuuid;
     const stillThis = () => currentStationRef.current?.stationuuid === st.stationuuid;
     // Наши проверенные станции (эксклюзив) — сначала одна повторная попытка: часто это короткий сбой сети
@@ -1295,6 +1347,8 @@ export const AudioProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     if (sleepTimerRemainingSec === null) return;
 
     if (sleepTimerRemainingSec <= 0) {
+      userPausedRef.current = true;
+      interruptedRef.current = false;
       if (audioRef.current && isPlaying) {
         audioRef.current.pause();
         setIsPlaying(false);
@@ -1370,6 +1424,8 @@ export const AudioProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     const state = isPlaying ? 'playing' : 'paused';
     const play = () => controlsRef.current.resumeLive();
     const pause = () => {
+      userPausedRef.current = true;
+      interruptedRef.current = false;
       if (resumeTimerRef.current) clearTimeout(resumeTimerRef.current);
       resumeTimerRef.current = null;
       audioRef.current?.pause();
