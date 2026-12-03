@@ -224,6 +224,7 @@ export const AudioProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   const userPausedRef = useRef(true);
   const interruptedRef = useRef(false);
   const autoTriesRef = useRef(0);
+  const offlineRetryRef = useRef(false);
   const resumeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const stallTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const previousVolumeRef = useRef<number>(0.85);
@@ -304,6 +305,10 @@ export const AudioProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       userPausedRef.current = false;
       interruptedRef.current = false;
       autoTriesRef.current = 0;
+      if (offlineRetryRef.current) {
+        offlineRetryRef.current = false;
+        setError(null);
+      }
       startedRef.current = true;
       pausedAtRef.current = 0;
       clearStallTimer();
@@ -584,9 +589,10 @@ export const AudioProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   // Эфир прервался не по воле пользователя (звонок, будильник другого приложения, пропал интернет) —
   // продолжаем сами: когда вернулась сеть, когда вернулись в приложение, и каждые 5 секунд (до 10 минут).
   useEffect(() => {
+    // Экран погашен / приложение в фоне: только мягкий play() — поток не пересоздаём (iOS в фоне не даст запустить новый)
+    // На экране: полноценное переподключение к эфиру
     const tryResume = () => {
       if (userPausedRef.current || !interruptedRef.current) return;
-      if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
       const a = audioRef.current;
       if (!a || !streamUrlRef.current) return;
       if (!a.paused && a.readyState >= 3) {
@@ -594,23 +600,21 @@ export const AudioProvider: React.FC<{ children: React.ReactNode }> = ({ childre
         return;
       }
       if (resumeTimerRef.current) return; // уже подключаемся
-      if (autoTriesRef.current >= 120) return;
+      if (document.visibilityState !== 'visible') {
+        a.play().catch(() => {});
+        return;
+      }
+      if (autoTriesRef.current >= 20) return;
       autoTriesRef.current += 1;
       controlsRef.current.resumeLive();
     };
     const onVisible = () => {
       if (document.visibilityState === 'visible') tryResume();
     };
-    const iv = setInterval(tryResume, 5000);
     window.addEventListener('online', tryResume);
-    window.addEventListener('focus', tryResume);
-    window.addEventListener('pageshow', tryResume);
     document.addEventListener('visibilitychange', onVisible);
     return () => {
-      clearInterval(iv);
       window.removeEventListener('online', tryResume);
-      window.removeEventListener('focus', tryResume);
-      window.removeEventListener('pageshow', tryResume);
       document.removeEventListener('visibilitychange', onVisible);
     };
   }, []);
@@ -1250,10 +1254,34 @@ export const AudioProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   failureRef.current = async (st: Station, url: string, reason: string) => {
     if (failingRef.current === st.stationuuid) return;
     // Нет интернета у самого слушателя — станция не виновата: не прячем её и не листаем, продолжим, когда сеть вернётся
-    if (typeof navigator !== 'undefined' && navigator.onLine === false) {
-      setIsLoading(false);
-      setError('Нет интернета — эфир продолжится, как только связь вернётся');
-      if (!userPausedRef.current) interruptedRef.current = true;
+    // Связь пропала (метро, лифт, экран погашен в слабой сети): переподключаемся к той же станции каждые 3 с, до 2 минут
+    if ((typeof navigator !== 'undefined' && navigator.onLine === false) || offlineRetryRef.current) {
+      if (offlineRetryRef.current) return; // уже переподключаемся
+      offlineRetryRef.current = true;
+      setIsLoading(true);
+      setError('Нет связи — переподключаемся…');
+      let n = 0;
+      const tick = () => {
+        setTimeout(() => {
+          const a = audioRef.current;
+          if (!offlineRetryRef.current || userPausedRef.current || currentStationRef.current?.stationuuid !== st.stationuuid || !a) {
+            offlineRetryRef.current = false;
+            return;
+          }
+          if (++n > 40) {
+            offlineRetryRef.current = false;
+            setIsLoading(false);
+            setError('Нет связи с интернетом — нажмите ▶, когда связь вернётся');
+            return;
+          }
+          if (navigator.onLine !== false) {
+            setStream(a, url);
+            a.play().catch(() => {});
+          }
+          tick();
+        }, 3000);
+      };
+      tick();
       return;
     }
     failingRef.current = st.stationuuid;

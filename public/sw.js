@@ -40,7 +40,22 @@ self.addEventListener('fetch', (e) => {
     );
     return;
   }
-  const networkFirst = req.mode === 'navigate' || !url.pathname.includes('/assets/');
+  // Запуск приложения (страница): сразу копия из кэша — без белого экрана на iPhone, пока ждём сеть;
+  // свежая версия страницы скачивается в фоне и откроется при следующем запуске
+  const shell = req.mode === 'navigate' && (url.pathname.endsWith('/') || url.pathname.endsWith('/index.html'));
+  if (shell) {
+    const fresh = fetchWithTimeout(req, { cache: 'no-cache' }, 15000).then((res) => {
+      if (res.ok) {
+        const copy = res.clone();
+        caches.open(CACHE).then((c) => c.put('index.html', copy));
+      }
+      return res;
+    });
+    e.waitUntil(fresh.catch(() => {}));
+    e.respondWith(caches.match('index.html').then((cached) => cached || fresh));
+    return;
+  }
+  const networkFirst = !url.pathname.includes('/assets/');
   if (networkFirst) {
     e.respondWith(
       fetchWithTimeout(req, { cache: 'no-cache' }, req.mode === 'navigate' ? 3500 : 6000)
