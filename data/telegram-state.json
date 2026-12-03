@@ -317,7 +317,8 @@
     "3ec0a854-2e08-4cac-b2d1-5c418a87a4a1",
     "ex-fip-pop",
     "cd706e3b-e435-4e5a-bf8e-c0e2c5072de0",
-    "97298e49-7279-4ab4-b24f-ab212ee4c59d"
+    "97298e49-7279-4ab4-b24f-ab212ee4c59d",
+    "ex-record-tm"
   ],
   "news": [
     "https://stereogum.com/2515626/the-flaming-lips-announce-first-post-steven-drozd-album-the-teardrop-throbs-hear-god-will-control-the-werewolves/music/",
@@ -1020,6 +1021,5 @@
   "featCta": 146,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-03T08",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-03T09"
 }
