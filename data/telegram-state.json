@@ -321,9 +321,6 @@
     "ex-record-tm"
   ],
   "news": [
-    "https://stereogum.com/2515626/the-flaming-lips-announce-first-post-steven-drozd-album-the-teardrop-throbs-hear-god-will-control-the-werewolves/music/",
-    "https://www.rollingstone.com/music/music-news/tate-mcrae-billboard-hot-100-number-two-olivia-rodrigo-1235645932/",
-    "https://stereogum.com/2515621/lazer-bullet-announce-debut-album-40k-psychosis-angel-hear-angel-shit/music/",
     "https://www.nme.com/news/music/heartworms-interview-guess-im-stuck-in-the-dark-new-album-interpol-bloc-party-tour-3974261?utm_source=rss&utm_medium=rss&utm_campaign=heartworms-interview-guess-im-stuck-in-the-dark-new-album-interpol-bloc-party-tour",
     "https://stereogum.com/2515605/omnis-philip-frobos-announces-new-solo-album-taste-for-the-unsavory-hear-the-handoff-feat-gustafs-lydia-gammill/music/",
     "https://consequence.net/2026/10/sharon-osbourne-visits-ozzy-osbourne-grave-every-day/",
@@ -720,7 +717,10 @@
     "https://www.nme.com/news/music/death-from-above-1979-interview-private-lives-css-3977409",
     "https://www.rollingstone.com/music/music-news/foo-fighters-2027-take-cover-world-tour-north-america-dates-1235668014/",
     "https://www.intermedia.ru/news/408502",
-    "https://www.billboard.com/music/rb-hip-hop/snoop-dogg-christmas-all-star-special-1236393711/"
+    "https://www.billboard.com/music/rb-hip-hop/snoop-dogg-christmas-all-star-special-1236393711/",
+    "https://www.intermedia.ru/news/408518",
+    "https://www.intermedia.ru/news/408515",
+    "https://www.nme.com/news/music/taylor-swift-welcomes-smaller-venues-theres-magic-to-them-3977636"
   ],
   "releases": [
     "1.0.6",
@@ -734,7 +734,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 1,
-  "lastNewsSource": "Billboard",
+  "lastNewsSource": "NME",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1022,6 +1022,5 @@
   "featCta": 147,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-03T11",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-03T12"
 }
