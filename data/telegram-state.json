@@ -326,7 +326,6 @@
     "69bc7084-523c-11ea-be63-52543be04c81"
   ],
   "news": [
-    "https://consequence.net/2026/10/sharon-osbourne-visits-ozzy-osbourne-grave-every-day/",
     "https://pitchfork.com/story/sophia-stel-is-going-on-the-greatest-tour-of-all-time/",
     "https://consequence.net/2026/10/judeline-los-angeles-new-album-bby-wow-karol-g/",
     "https://stereogum.com/2515652/evilgiane-slimesito-announce-new-album-evilslime-2-out-friday-hear-georgia-state/news/",
@@ -725,7 +724,8 @@
     "https://www.intermedia.ru/news/408515",
     "https://www.nme.com/news/music/taylor-swift-welcomes-smaller-venues-theres-magic-to-them-3977636",
     "https://www.billboard.com/music/music-news/kellie-pickler-david-archuleta-celebrity-family-feud-idol-1236393790/",
-    "https://www.intermedia.ru/news/408527"
+    "https://www.intermedia.ru/news/408527",
+    "https://www.nme.com/news/music/celine-dion-to-headline-londons-bst-hyde-park-2027-buy-tickets-3977709"
   ],
   "releases": [
     "1.0.6",
@@ -739,7 +739,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 1,
-  "lastNewsSource": "InterMedia",
+  "lastNewsSource": "NME",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1030,6 +1030,5 @@
   "featCta": 151,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-04T11",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-04T12"
 }
