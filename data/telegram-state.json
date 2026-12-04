@@ -325,7 +325,6 @@
     "b1201e74-2979-44d8-866e-02f74347a8d0"
   ],
   "news": [
-    "https://stereogum.com/2515605/omnis-philip-frobos-announces-new-solo-album-taste-for-the-unsavory-hear-the-handoff-feat-gustafs-lydia-gammill/music/",
     "https://consequence.net/2026/10/sharon-osbourne-visits-ozzy-osbourne-grave-every-day/",
     "https://pitchfork.com/story/sophia-stel-is-going-on-the-greatest-tour-of-all-time/",
     "https://consequence.net/2026/10/judeline-los-angeles-new-album-bby-wow-karol-g/",
@@ -724,7 +723,8 @@
     "https://www.intermedia.ru/news/408518",
     "https://www.intermedia.ru/news/408515",
     "https://www.nme.com/news/music/taylor-swift-welcomes-smaller-venues-theres-magic-to-them-3977636",
-    "https://www.billboard.com/music/music-news/kellie-pickler-david-archuleta-celebrity-family-feud-idol-1236393790/"
+    "https://www.billboard.com/music/music-news/kellie-pickler-david-archuleta-celebrity-family-feud-idol-1236393790/",
+    "https://www.intermedia.ru/news/408527"
   ],
   "releases": [
     "1.0.6",
@@ -738,7 +738,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 1,
-  "lastNewsSource": "Billboard",
+  "lastNewsSource": "InterMedia",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1028,6 +1028,5 @@
   "featCta": 149,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-04T06",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-04T07"
 }
