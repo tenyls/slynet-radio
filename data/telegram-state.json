@@ -321,7 +321,8 @@
     "ex-record-tm",
     "ad1ccf58-9748-4f2f-946e-11026b171ab7",
     "ca2d0aa2-6fc8-4761-beb6-ce692a4a9bf5",
-    "ex-record-brks"
+    "ex-record-brks",
+    "b1201e74-2979-44d8-866e-02f74347a8d0"
   ],
   "news": [
     "https://stereogum.com/2515605/omnis-philip-frobos-announces-new-solo-album-taste-for-the-unsavory-hear-the-handoff-feat-gustafs-lydia-gammill/music/",
@@ -1027,6 +1028,5 @@
   "featCta": 149,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-03T21",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-04T06"
 }
