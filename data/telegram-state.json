@@ -328,7 +328,8 @@
     "0eb3dbcf-05f7-480e-83f4-7718102a4820",
     "b8999692-0fba-4660-8934-c74167efc9e0",
     "ex-record-complextro",
-    "af6f51b1-0ca9-11ea-a87e-52543be04c81"
+    "af6f51b1-0ca9-11ea-a87e-52543be04c81",
+    "53241c38-4a74-4beb-9514-1033913d1ede"
   ],
   "news": [
     "https://www.rollingstone.com/music/music-news/flaming-lips-teardrop-throbs-album-announcement-1235648060/",
@@ -1038,6 +1039,5 @@
   "featCta": 155,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-05T12",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-05T13"
 }
