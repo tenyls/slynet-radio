@@ -330,7 +330,6 @@
     "ex-record-complextro"
   ],
   "news": [
-    "https://consequence.net/2026/10/judeline-los-angeles-new-album-bby-wow-karol-g/",
     "https://stereogum.com/2515652/evilgiane-slimesito-announce-new-album-evilslime-2-out-friday-hear-georgia-state/news/",
     "https://www.rollingstone.com/music/music-news/flaming-lips-teardrop-throbs-album-announcement-1235648060/",
     "https://pitchfork.com/story/the-flaming-lips-reveal-a-album-the-teardrop-throbs/",
@@ -729,7 +728,8 @@
     "https://www.billboard.com/music/music-news/kellie-pickler-david-archuleta-celebrity-family-feud-idol-1236393790/",
     "https://www.intermedia.ru/news/408527",
     "https://www.nme.com/news/music/celine-dion-to-headline-londons-bst-hyde-park-2027-buy-tickets-3977709",
-    "https://www.billboard.com/lists/biggest-music-law-stories-2026-ai-bad-bunny-live-nation-bts/"
+    "https://www.billboard.com/lists/biggest-music-law-stories-2026-ai-bad-bunny-live-nation-bts/",
+    "https://www.intermedia.ru/news/408474"
   ],
   "releases": [
     "1.0.6",
@@ -743,7 +743,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 1,
-  "lastNewsSource": "Billboard",
+  "lastNewsSource": "InterMedia",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1036,6 +1036,5 @@
   "featCta": 153,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-05T06",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-05T07"
 }
