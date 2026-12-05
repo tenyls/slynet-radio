@@ -332,7 +332,6 @@
     "53241c38-4a74-4beb-9514-1033913d1ede"
   ],
   "news": [
-    "https://www.rollingstone.com/music/music-news/flaming-lips-teardrop-throbs-album-announcement-1235648060/",
     "https://pitchfork.com/story/the-flaming-lips-reveal-a-album-the-teardrop-throbs/",
     "https://consequence.net/2026/10/foreigner-2027-vegas-residency/",
     "https://www.rollingstone.com/music/music-news/drake-spotify-fake-stream-fraud-lawsuit-dismissed-1235648076/",
@@ -731,7 +730,8 @@
     "https://www.nme.com/news/music/celine-dion-to-headline-londons-bst-hyde-park-2027-buy-tickets-3977709",
     "https://www.billboard.com/lists/biggest-music-law-stories-2026-ai-bad-bunny-live-nation-bts/",
     "https://www.intermedia.ru/news/408474",
-    "https://www.nme.com/news/music/keith-richards-says-the-rolling-stones-live-hiatus-is-frustrating-3977870"
+    "https://www.nme.com/news/music/keith-richards-says-the-rolling-stones-live-hiatus-is-frustrating-3977870",
+    "https://www.billboard.com/culture/product-recommendations/how-to-watch-lil-jon-perform-texas-vs-georgia-football-free-1236395474/"
   ],
   "releases": [
     "1.0.6",
@@ -745,7 +745,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 1,
-  "lastNewsSource": "NME",
+  "lastNewsSource": "Billboard",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1040,6 +1040,5 @@
   "featCta": 156,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-05T16",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-05T17"
 }
