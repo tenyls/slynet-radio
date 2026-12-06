@@ -337,7 +337,6 @@
     "a14b9dde-af38-4bf1-beb5-d1ece9062b35"
   ],
   "news": [
-    "https://www.rollingstone.com/music/music-news/drake-spotify-fake-stream-fraud-lawsuit-dismissed-1235648076/",
     "https://www.rollingstone.com/music/music-news/jack-antonoff-ed-sheeran-macklemore-tour-1235648117/",
     "https://pitchfork.com/story/the-flaming-lips-reveal-new-album-the-teardrop-throbs/",
     "https://consequence.net/2026/10/sophia-stel-2027-north-american-tour-dates/",
@@ -736,7 +735,8 @@
     "https://www.nme.com/news/music/keith-richards-says-the-rolling-stones-live-hiatus-is-frustrating-3977870",
     "https://www.billboard.com/culture/product-recommendations/how-to-watch-lil-jon-perform-texas-vs-georgia-football-free-1236395474/",
     "https://www.intermedia.ru/news/408475",
-    "https://www.nme.com/news/music/kneecap-janelle-monae-ms-rachel-mark-ruffalo-letter-venues-rejecting-macklemore-palestine-tour-3977910"
+    "https://www.nme.com/news/music/kneecap-janelle-monae-ms-rachel-mark-ruffalo-letter-venues-rejecting-macklemore-palestine-tour-3977910",
+    "https://pitchfork.com/story/watch-don-toliver-make-his-saturday-night-live-debut/"
   ],
   "releases": [
     "1.0.6",
@@ -750,7 +750,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 1,
-  "lastNewsSource": "NME",
+  "lastNewsSource": "Pitchfork",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1048,6 +1048,5 @@
   "featCta": 160,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-06T16",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-06T17"
 }
