@@ -331,7 +331,8 @@
     "af6f51b1-0ca9-11ea-a87e-52543be04c81",
     "53241c38-4a74-4beb-9514-1033913d1ede",
     "ex-record-nashashlyki",
-    "a4be486b-4dbc-443d-afbf-0d6483d80181"
+    "a4be486b-4dbc-443d-afbf-0d6483d80181",
+    "df716345-217b-4c1e-9f0a-8f58dce692aa"
   ],
   "news": [
     "https://pitchfork.com/story/the-flaming-lips-reveal-a-album-the-teardrop-throbs/",
@@ -1043,6 +1044,5 @@
   "featCta": 157,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-05T21",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-06T06"
 }
