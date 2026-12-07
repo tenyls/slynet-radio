@@ -46,23 +46,41 @@
     <style>html,body{background:#09090b;color:#f5f5f5}#boot-fallback{display:none}</style>
     <script>
       // Страховка от «белого экрана» (iPhone/Safari выгружает вкладку из памяти, а при возврате загрузка может зависнуть).
-      // Если через 10 с интерфейс так и не появился — показываем кнопку и один раз перезагружаем сами.
+      // Если интерфейс так и не появился — один раз сами сбрасываем сохранённую копию сайта (кэш + service worker)
+      // и перезагружаем; если и это не помогло — показываем кнопку, которая делает то же самое.
       (function () {
         var KEY = 'slynet_boot_reload';
         function empty() { var r = document.getElementById('root'); return !r || !r.firstChild; }
+        function hardReset(next) {
+          var done = false;
+          function go() { if (done) return; done = true; next(); }
+          try {
+            var jobs = [];
+            if (window.caches) jobs.push(caches.keys().then(function (k) { return Promise.all(k.map(function (x) { return caches.delete(x); })); }));
+            if (navigator.serviceWorker) jobs.push(navigator.serviceWorker.getRegistrations().then(function (r) { return Promise.all(r.map(function (x) { return x.unregister(); })); }));
+            Promise.all(jobs).then(go, go);
+          } catch (e) { go(); }
+          setTimeout(go, 2500);
+        }
+        window.__slyReset = function () { hardReset(function () { location.reload(); }); };
         function rescue() {
           if (!empty()) return;
           var last = +sessionStorage.getItem(KEY) || 0;
-          if (Date.now() - last > 60000) { sessionStorage.setItem(KEY, String(Date.now())); location.reload(); return; }
+          if (Date.now() - last > 60000) { sessionStorage.setItem(KEY, String(Date.now())); window.__slyReset(); return; }
           var f = document.getElementById('boot-fallback'); if (f) f.style.display = 'flex';
         }
         setTimeout(rescue, 10000);
+        // Не загрузился файл сайта (скрипт/стили из assets) — не ждём 10 секунд
+        addEventListener('error', function (e) {
+          var t = e && e.target;
+          if (t && (t.tagName === 'SCRIPT' || t.tagName === 'LINK') && /\/assets\//.test(t.src || t.href || '')) setTimeout(rescue, 1500);
+        }, true);
         // Возврат на страницу из кэша браузера (bfcache) с пустым экраном
         addEventListener('pageshow', function (e) { if (e.persisted && empty()) location.reload(); });
-        // Не загрузился кусок сайта после обновления (старая версия в памяти) — перезагружаем один раз
+        // Не загрузился кусок сайта после обновления (старая версия в памяти) — сбрасываем копию и перезагружаем один раз
         addEventListener('vite:preloadError', function (e) {
           var last = +sessionStorage.getItem(KEY) || 0;
-          if (Date.now() - last > 60000) { e.preventDefault(); sessionStorage.setItem(KEY, String(Date.now())); location.reload(); }
+          if (Date.now() - last > 60000) { e.preventDefault(); sessionStorage.setItem(KEY, String(Date.now())); window.__slyReset(); }
         });
       })();
     </script>
@@ -72,7 +90,7 @@
     <div id="boot-fallback" style="position:fixed;inset:0;align-items:center;justify-content:center;flex-direction:column;gap:16px;font-family:system-ui,sans-serif;text-align:center;padding:24px">
       <div style="font-size:18px;font-weight:700">SlyNet Radio загружается дольше обычного</div>
       <div style="font-size:14px;color:#a1a1aa">Проверьте интернет и нажмите кнопку</div>
-      <button onclick="location.reload()" style="padding:12px 22px;border:0;border-radius:14px;background:#10b981;color:#09090b;font-weight:800;font-size:15px">Перезагрузить</button>
+      <button onclick="window.__slyReset()" style="padding:12px 22px;border:0;border-radius:14px;background:#10b981;color:#09090b;font-weight:800;font-size:15px">Перезагрузить</button>
     </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
