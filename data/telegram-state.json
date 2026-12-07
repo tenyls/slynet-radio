@@ -341,7 +341,6 @@
     "3b7fc8b5-c929-47ab-b203-ededce877a24"
   ],
   "news": [
-    "https://pitchfork.com/story/the-flaming-lips-reveal-new-album-the-teardrop-throbs/",
     "https://consequence.net/2026/10/sophia-stel-2027-north-american-tour-dates/",
     "https://www.intermedia.ru/news/407593",
     "https://www.intermedia.ru/news/407656",
@@ -740,7 +739,8 @@
     "https://www.intermedia.ru/news/408475",
     "https://www.nme.com/news/music/kneecap-janelle-monae-ms-rachel-mark-ruffalo-letter-venues-rejecting-macklemore-palestine-tour-3977910",
     "https://pitchfork.com/story/watch-don-toliver-make-his-saturday-night-live-debut/",
-    "https://www.intermedia.ru/news/408525"
+    "https://www.intermedia.ru/news/408525",
+    "https://www.billboard.com/lists/o2-20th-anniversary-celebration-lineup-concerts/"
   ],
   "releases": [
     "1.0.6",
@@ -754,7 +754,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 2,
-  "lastNewsSource": "InterMedia",
+  "lastNewsSource": "Billboard",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1054,6 +1054,5 @@
   "featCta": 163,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-07T11",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-07T12"
 }
