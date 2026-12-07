@@ -340,7 +340,8 @@
     "33aa931b-0e2f-49b9-b8df-8d98c04a286b",
     "3b7fc8b5-c929-47ab-b203-ededce877a24",
     "ex-swiss-classic",
-    "7b03996e-6ea0-4db5-8168-ddd1463faec2"
+    "7b03996e-6ea0-4db5-8168-ddd1463faec2",
+    "c6a3534f-d974-4990-a53b-609614066163"
   ],
   "news": [
     "https://consequence.net/2026/10/sophia-stel-2027-north-american-tour-dates/",
@@ -1058,6 +1059,5 @@
   "featCta": 165,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-07T20",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-07T21"
 }
