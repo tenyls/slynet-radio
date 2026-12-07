@@ -335,7 +335,8 @@
     "df716345-217b-4c1e-9f0a-8f58dce692aa",
     "ex-record-mmbt",
     "a14b9dde-af38-4bf1-beb5-d1ece9062b35",
-    "34a15ee8-a71b-4004-8fce-83650b46af66"
+    "34a15ee8-a71b-4004-8fce-83650b46af66",
+    "ex-record-mashup"
   ],
   "news": [
     "https://www.rollingstone.com/music/music-news/jack-antonoff-ed-sheeran-macklemore-tour-1235648117/",
@@ -1050,6 +1051,5 @@
   "featCta": 161,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-06T21",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-07T06"
 }
