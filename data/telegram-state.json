@@ -346,7 +346,6 @@
     "bb0ab7f4-e1f0-495e-bdba-e57b7a428988"
   ],
   "news": [
-    "https://www.intermedia.ru/news/407593",
     "https://www.intermedia.ru/news/407656",
     "https://pitchfork.com/story/dead-mans-bones-unveil-first-new-song-in-17-years/",
     "https://www.nme.com/news/music/sophia-stel-2027-uk-europe-north-america-tour-dates-buy-tickets-3974318?utm_source=rss&utm_medium=rss&utm_campaign=sophia-stel-2027-uk-europe-north-america-tour-dates-buy-tickets",
@@ -745,7 +744,8 @@
     "https://pitchfork.com/story/watch-don-toliver-make-his-saturday-night-live-debut/",
     "https://www.intermedia.ru/news/408525",
     "https://www.billboard.com/lists/o2-20th-anniversary-celebration-lineup-concerts/",
-    "https://www.intermedia.ru/news/408627"
+    "https://www.intermedia.ru/news/408627",
+    "https://www.nme.com/news/music/paul-mccartney-doesnt-see-the-point-of-worrying-about-death-3978080"
   ],
   "releases": [
     "1.0.6",
@@ -759,7 +759,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 2,
-  "lastNewsSource": "InterMedia",
+  "lastNewsSource": "NME",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1062,6 +1062,5 @@
   "featCta": 166,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-08T11",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-08T12"
 }
