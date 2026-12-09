@@ -348,7 +348,8 @@
     "ex-record-ibiza",
     "ebc6ab9f-57be-4ee8-9209-327ee71c7a86",
     "962b509f-0601-11e8-ae97-52543be04c81",
-    "ex-record-summerlounge"
+    "ex-record-summerlounge",
+    "29cd4b62-14e2-11e9-a80b-52543be04c81"
   ],
   "news": [
     "https://www.intermedia.ru/news/407691",
@@ -1070,6 +1071,5 @@
   "featCta": 170,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-09T12",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-09T13"
 }
