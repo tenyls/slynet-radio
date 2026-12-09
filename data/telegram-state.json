@@ -352,7 +352,6 @@
     "29cd4b62-14e2-11e9-a80b-52543be04c81"
   ],
   "news": [
-    "https://www.intermedia.ru/news/407691",
     "https://pitchfork.com/story/jay-z-confirmed-for-super-bowl-2027-halftime-show/",
     "https://www.rollingstone.com/music/music-news/jay-z-headline-2027-super-bowl-halftime-show-1235648064/",
     "https://www.rollingstone.com/music/music-news/neil-young-sues-trump-pac-rockin-in-the-free-world-rally-1235648258/",
@@ -751,7 +750,8 @@
     "https://www.nme.com/news/music/paul-mccartney-doesnt-see-the-point-of-worrying-about-death-3978080",
     "https://www.billboard.com/lists/biggest-music-streaming-stories-2026-spotify-remixes-ai/",
     "https://www.intermedia.ru/news/408585",
-    "https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/"
+    "https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/",
+    "https://www.nme.com/news/music/brit-awards-2027-sienna-spiro-announced-as-first-live-performer-3978330"
   ],
   "releases": [
     "1.0.6",
@@ -765,7 +765,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 2,
-  "lastNewsSource": "Pitchfork",
+  "lastNewsSource": "NME",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1072,6 +1072,5 @@
   "featCta": 171,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-09T16",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-09T17"
 }
