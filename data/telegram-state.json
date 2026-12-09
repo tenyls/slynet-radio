@@ -349,7 +349,8 @@
     "ebc6ab9f-57be-4ee8-9209-327ee71c7a86",
     "962b509f-0601-11e8-ae97-52543be04c81",
     "ex-record-summerlounge",
-    "29cd4b62-14e2-11e9-a80b-52543be04c81"
+    "29cd4b62-14e2-11e9-a80b-52543be04c81",
+    "4f2c60ee-227d-4f8a-8327-b53190e51a77"
   ],
   "news": [
     "https://pitchfork.com/story/jay-z-confirmed-for-super-bowl-2027-halftime-show/",
@@ -1072,6 +1073,5 @@
   "featCta": 171,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-09T17",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-09T18"
 }
