@@ -347,7 +347,8 @@
     "206f93c5-5f3c-4ba1-82c2-19a42582fcc2",
     "ex-record-ibiza",
     "ebc6ab9f-57be-4ee8-9209-327ee71c7a86",
-    "962b509f-0601-11e8-ae97-52543be04c81"
+    "962b509f-0601-11e8-ae97-52543be04c81",
+    "ex-record-summerlounge"
   ],
   "news": [
     "https://www.nme.com/news/music/sophia-stel-2027-uk-europe-north-america-tour-dates-buy-tickets-3974318?utm_source=rss&utm_medium=rss&utm_campaign=sophia-stel-2027-uk-europe-north-america-tour-dates-buy-tickets",
@@ -1068,6 +1069,5 @@
   "featCta": 169,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-09T08",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-09T09"
 }
