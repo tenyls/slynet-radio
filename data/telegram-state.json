@@ -360,8 +360,6 @@
     "ex-record-nu-dance"
   ],
   "news": [
-    "https://www.intermedia.ru/news/407696",
-    "https://pitchfork.com/story/sufjan-stevens-makes-first-live-appearance-in-over-eight-years/",
     "https://www.rollingstone.com/music/music-news/taylor-swift-nashville-songwriters-hall-of-fame-speech-1235648096/",
     "https://www.rollingstone.com/music/music-news/taylor-swift-inducted-nashville-songwriters-hall-of-fame-1235648093/",
     "https://www.intermedia.ru/news/407693",
@@ -759,7 +757,9 @@
     "https://www.nme.com/news/music/brit-awards-2027-sienna-spiro-announced-as-first-live-performer-3978330",
     "https://www.intermedia.ru/news/408606",
     "https://www.nme.com/news/music/victims-family-drop-wrongful-death-lawsuit-against-d4vd-to-focus-solely-on-criminal-case-3978439",
-    "https://www.billboard.com/music/chart-beat/nogizaka46-34th-japan-hot-100-number-1-kimi-loss-1236401911/"
+    "https://www.billboard.com/music/chart-beat/nogizaka46-34th-japan-hot-100-number-1-kimi-loss-1236401911/",
+    "https://www.intermedia.ru/news/408712",
+    "https://www.intermedia.ru/news/408625"
   ],
   "releases": [
     "1.0.6",
@@ -773,7 +773,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 2,
-  "lastNewsSource": "Billboard",
+  "lastNewsSource": "InterMedia",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1084,6 +1084,5 @@
   "featCta": 176,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-11T06",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-11T07"
 }
