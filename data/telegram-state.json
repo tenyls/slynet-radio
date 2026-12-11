@@ -356,7 +356,8 @@
     "4fc00115-e4af-4cd3-9efa-a4bf2366b357",
     "ex-record-rock",
     "e47ce4b2-b15d-4ef4-b345-2a7cb3344cc3",
-    "32eb1eb1-b712-4137-b670-0a620ce04d97"
+    "32eb1eb1-b712-4137-b670-0a620ce04d97",
+    "ex-record-nu-dance"
   ],
   "news": [
     "https://www.intermedia.ru/news/407696",
@@ -1083,6 +1084,5 @@
   "featCta": 176,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-10T21",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-11T06"
 }
