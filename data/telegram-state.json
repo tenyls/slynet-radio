@@ -361,7 +361,6 @@
     "3f107ac4-949c-4c65-8bea-d1cba3a7e728"
   ],
   "news": [
-    "https://www.rollingstone.com/music/music-news/taylor-swift-nashville-songwriters-hall-of-fame-speech-1235648096/",
     "https://www.rollingstone.com/music/music-news/taylor-swift-inducted-nashville-songwriters-hall-of-fame-1235648093/",
     "https://www.intermedia.ru/news/407693",
     "https://www.intermedia.ru/news/407699",
@@ -760,7 +759,8 @@
     "https://www.nme.com/news/music/victims-family-drop-wrongful-death-lawsuit-against-d4vd-to-focus-solely-on-criminal-case-3978439",
     "https://www.billboard.com/music/chart-beat/nogizaka46-34th-japan-hot-100-number-1-kimi-loss-1236401911/",
     "https://www.intermedia.ru/news/408712",
-    "https://www.intermedia.ru/news/408625"
+    "https://www.intermedia.ru/news/408625",
+    "https://www.nme.com/news/music/brits-2027-take-that-to-be-honoured-with-outstanding-contribution-to-music-award-3978586"
   ],
   "releases": [
     "1.0.6",
@@ -774,7 +774,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 2,
-  "lastNewsSource": "InterMedia",
+  "lastNewsSource": "NME",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1086,6 +1086,5 @@
   "featCta": 178,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-11T11",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-11T12"
 }
