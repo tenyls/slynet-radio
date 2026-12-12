@@ -365,7 +365,6 @@
     "19b58094-7559-4815-8a41-c47f274bb34d"
   ],
   "news": [
-    "https://www.intermedia.ru/news/407693",
     "https://www.intermedia.ru/news/407699",
     "https://www.intermedia.ru/news/407698",
     "https://www.intermedia.ru/news/407697",
@@ -764,7 +763,8 @@
     "https://www.intermedia.ru/news/408712",
     "https://www.intermedia.ru/news/408625",
     "https://www.nme.com/news/music/brits-2027-take-that-to-be-honoured-with-outstanding-contribution-to-music-award-3978586",
-    "https://pitchfork.com/story/the-weeknd-and-justice-premiere-new-song-in-gta-vi-universe/"
+    "https://pitchfork.com/story/the-weeknd-and-justice-premiere-new-song-in-gta-vi-universe/",
+    "https://www.intermedia.ru/news/408652"
   ],
   "releases": [
     "1.0.6",
@@ -778,7 +778,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 2,
-  "lastNewsSource": "Pitchfork",
+  "lastNewsSource": "InterMedia",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1092,6 +1092,5 @@
   "featCta": 180,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-12T06",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-12T07"
 }
