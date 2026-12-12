@@ -1082,19 +1082,18 @@
   "camIndex": 22,
   "vkVia": "photo",
   "featRecent": [
-    "country",
     "quality",
     "rustore",
     "genres",
     "bass",
     "history",
     "search",
-    "android"
+    "android",
+    "iphone"
   ],
-  "featStyle": 6,
-  "featCta": 182,
+  "featStyle": 7,
+  "featCta": 183,
   "vkPhotoTry": "fetch failed",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-12T13",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-12T14"
 }
