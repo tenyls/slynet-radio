@@ -366,7 +366,6 @@
     "ex-record-2step"
   ],
   "news": [
-    "https://www.intermedia.ru/news/407699",
     "https://www.intermedia.ru/news/407698",
     "https://www.intermedia.ru/news/407697",
     "https://www.intermedia.ru/news/407701",
@@ -765,7 +764,8 @@
     "https://www.intermedia.ru/news/408625",
     "https://www.nme.com/news/music/brits-2027-take-that-to-be-honoured-with-outstanding-contribution-to-music-award-3978586",
     "https://pitchfork.com/story/the-weeknd-and-justice-premiere-new-song-in-gta-vi-universe/",
-    "https://www.intermedia.ru/news/408652"
+    "https://www.intermedia.ru/news/408652",
+    "https://www.nme.com/news/music/check-out-madonnas-huge-35-minute-confessions-ii-megamix-3978698"
   ],
   "releases": [
     "1.0.6",
@@ -779,7 +779,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 2,
-  "lastNewsSource": "InterMedia",
+  "lastNewsSource": "NME",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1094,6 +1094,5 @@
   "featCta": 182,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-12T11",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-12T12"
 }
