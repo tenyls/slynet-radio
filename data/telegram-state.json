@@ -785,7 +785,7 @@
     "RuStore-2026-11-08",
     "RU-2026-11-18"
   ],
-  "askIndex": 2,
+  "askIndex": 3,
   "lastNewsSource": "Rolling Stone",
   "lastReleaseAt": 1795034616608,
   "cams": [
@@ -1105,6 +1105,5 @@
   "featCta": 187,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-13T17",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-13T18"
 }
