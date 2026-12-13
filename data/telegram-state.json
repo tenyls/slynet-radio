@@ -373,7 +373,6 @@
     "4748a2a9-2f27-4e4d-a15f-a91448a75830"
   ],
   "news": [
-    "https://www.intermedia.ru/news/407694",
     "https://www.nme.com/news/music/watch-macklemore-hozier-kneecap-free-palestine-show-in-dublin-3974333?utm_source=rss&utm_medium=rss&utm_campaign=watch-macklemore-hozier-kneecap-free-palestine-show-in-dublin",
     "https://www.intermedia.ru/news/407703",
     "https://www.intermedia.ru/news/407708",
@@ -772,7 +771,8 @@
     "https://www.nme.com/news/music/check-out-madonnas-huge-35-minute-confessions-ii-megamix-3978698",
     "https://www.billboard.com/music/latin/karol-g-dancer-edgar-gomez-rodriguez-estadio-el-campin-1236404319/",
     "https://www.intermedia.ru/news/408675",
-    "https://www.nme.com/news/music/watch-jamie-t-bring-out-suggs-kate-nash-carl-barat-and-hugo-white-at-wembley-3978718"
+    "https://www.nme.com/news/music/watch-jamie-t-bring-out-suggs-kate-nash-carl-barat-and-hugo-white-at-wembley-3978718",
+    "https://www.rollingstone.com/music/music-news/deen-castronovo-journey-drummer-dead-obituary-1235675345/"
   ],
   "releases": [
     "1.0.6",
@@ -786,7 +786,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 2,
-  "lastNewsSource": "NME",
+  "lastNewsSource": "Rolling Stone",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1105,6 +1105,5 @@
   "featCta": 187,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-13T16",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-13T17"
 }
