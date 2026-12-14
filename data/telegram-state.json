@@ -377,7 +377,6 @@
     "62633b87-8938-43c0-94e6-324b944eb138"
   ],
   "news": [
-    "https://www.intermedia.ru/news/407708",
     "https://www.intermedia.ru/news/407706",
     "https://www.intermedia.ru/news/407705",
     "https://www.intermedia.ru/news/407704",
@@ -776,7 +775,8 @@
     "https://www.nme.com/news/music/watch-jamie-t-bring-out-suggs-kate-nash-carl-barat-and-hugo-white-at-wembley-3978718",
     "https://www.rollingstone.com/music/music-news/deen-castronovo-journey-drummer-dead-obituary-1235675345/",
     "https://www.intermedia.ru/news/408761",
-    "https://www.nme.com/news/music/tributes-proto-punk-icon-gerry-roslie-the-sonics-dies-age-82-3978785"
+    "https://www.nme.com/news/music/tributes-proto-punk-icon-gerry-roslie-the-sonics-dies-age-82-3978785",
+    "https://www.billboard.com/music/country/belle-frantz-billboard-country-up-and-comer-december-1236402239/"
   ],
   "releases": [
     "1.0.6",
@@ -790,7 +790,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 3,
-  "lastNewsSource": "NME",
+  "lastNewsSource": "Billboard",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1112,6 +1112,5 @@
   "featCta": 191,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-14T16",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-14T17"
 }
