@@ -372,7 +372,8 @@
     "ex-record-rus",
     "4748a2a9-2f27-4e4d-a15f-a91448a75830",
     "3aa2641c-45aa-4ee8-b1e2-1b397fac47e5",
-    "ex-nts-1"
+    "ex-nts-1",
+    "1e090517-d381-49f4-bb54-9b18ea649b41"
   ],
   "news": [
     "https://www.intermedia.ru/news/407703",
@@ -1108,6 +1109,5 @@
   "featCta": 189,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-14T08",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-14T09"
 }
