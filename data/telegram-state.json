@@ -371,7 +371,8 @@
     "b075db07-a741-4756-86d4-4035292a02f2",
     "ex-record-rus",
     "4748a2a9-2f27-4e4d-a15f-a91448a75830",
-    "3aa2641c-45aa-4ee8-b1e2-1b397fac47e5"
+    "3aa2641c-45aa-4ee8-b1e2-1b397fac47e5",
+    "ex-nts-1"
   ],
   "news": [
     "https://www.nme.com/news/music/watch-macklemore-hozier-kneecap-free-palestine-show-in-dublin-3974333?utm_source=rss&utm_medium=rss&utm_campaign=watch-macklemore-hozier-kneecap-free-palestine-show-in-dublin",
@@ -1107,6 +1108,5 @@
   "featCta": 188,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-13T21",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-14T06"
 }
