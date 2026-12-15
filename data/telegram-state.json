@@ -381,8 +381,6 @@
     "ex-record-armin"
   ],
   "news": [
-    "https://www.intermedia.ru/news/407704",
-    "https://stereogum.com/2515664/dead-mans-bones-share-lost-in-the-night-first-new-music-in-17-years/music/",
     "https://stereogum.com/2515598/back-to-black-turns-20/reviews/the-anniversary/",
     "https://www.intermedia.ru/news/407700",
     "https://www.intermedia.ru/news/407692",
@@ -780,7 +778,9 @@
     "https://www.nme.com/news/music/tributes-proto-punk-icon-gerry-roslie-the-sonics-dies-age-82-3978785",
     "https://www.billboard.com/music/country/belle-frantz-billboard-country-up-and-comer-december-1236402239/",
     "https://www.intermedia.ru/news/408783",
-    "https://www.rollingstone.com/music/music-news/alanis-morissette-ex-staffer-denies-airport-drugs-hers-1235676159/"
+    "https://www.rollingstone.com/music/music-news/alanis-morissette-ex-staffer-denies-airport-drugs-hers-1235676159/",
+    "https://www.intermedia.ru/news/408796",
+    "https://www.nme.com/news/music/phoebe-bridgers-postpones-intimate-uk-acoustic-shows-again-never-been-sicker-3978924"
   ],
   "releases": [
     "1.0.6",
@@ -794,7 +794,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 3,
-  "lastNewsSource": "Rolling Stone",
+  "lastNewsSource": "NME",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1118,6 +1118,5 @@
   "featCta": 194,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-15T11",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-15T12"
 }
