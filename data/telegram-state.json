@@ -384,7 +384,8 @@
     "ex-record-reggae",
     "c60ab0ce-723c-43a9-85a4-ff544710f27f",
     "ebfd9ee6-f7a5-41ab-9c0c-cc104d996067",
-    "ex-record-hbass"
+    "ex-record-hbass",
+    "d0a1da9f-46b3-11e9-aa55-52543be04c81"
   ],
   "news": [
     "https://www.nme.com/news/music/kings-of-leon-announce-uk-european-exclusive-london-show-buy-tickets-3974370?utm_source=rss&utm_medium=rss&utm_campaign=kings-of-leon-announce-uk-european-exclusive-london-show-buy-tickets",
@@ -1128,6 +1129,5 @@
   "featCta": 199,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-16T17",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-16T18"
 }
