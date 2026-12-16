@@ -385,7 +385,6 @@
     "c60ab0ce-723c-43a9-85a4-ff544710f27f"
   ],
   "news": [
-    "https://www.intermedia.ru/news/407700",
     "https://www.intermedia.ru/news/407692",
     "https://stereogum.com/2515679/neil-young-sues-trump-pac-over-rockin-in-the-free-world/news/",
     "https://www.nme.com/news/music/kings-of-leon-announce-uk-european-exclusive-london-show-buy-tickets-3974370?utm_source=rss&utm_medium=rss&utm_campaign=kings-of-leon-announce-uk-european-exclusive-london-show-buy-tickets",
@@ -784,7 +783,8 @@
     "https://www.rollingstone.com/music/music-news/alanis-morissette-ex-staffer-denies-airport-drugs-hers-1235676159/",
     "https://www.intermedia.ru/news/408796",
     "https://www.nme.com/news/music/phoebe-bridgers-postpones-intimate-uk-acoustic-shows-again-never-been-sicker-3978924",
-    "https://stereogum.com/2541612/billy-joel-performs-at-first-scheduled-appearance-since-tour-cancellation/news/"
+    "https://stereogum.com/2541612/billy-joel-performs-at-first-scheduled-appearance-since-tour-cancellation/news/",
+    "https://www.intermedia.ru/news/408744"
   ],
   "releases": [
     "1.0.6",
@@ -798,7 +798,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 3,
-  "lastNewsSource": "Stereogum",
+  "lastNewsSource": "InterMedia",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1124,6 +1124,5 @@
   "featCta": 196,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-16T06",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-16T07"
 }
