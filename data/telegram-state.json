@@ -383,7 +383,8 @@
     "df4fc0be-f064-41fc-9b3e-d729f0a8fa1c",
     "ex-record-reggae",
     "c60ab0ce-723c-43a9-85a4-ff544710f27f",
-    "ebfd9ee6-f7a5-41ab-9c0c-cc104d996067"
+    "ebfd9ee6-f7a5-41ab-9c0c-cc104d996067",
+    "ex-record-hbass"
   ],
   "news": [
     "https://stereogum.com/2515679/neil-young-sues-trump-pac-over-rockin-in-the-free-world/news/",
@@ -1126,6 +1127,5 @@
   "featCta": 198,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-16T12",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-16T13"
 }
