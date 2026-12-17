@@ -391,7 +391,6 @@
     "96188fad-0601-11e8-ae97-52543be04c81"
   ],
   "news": [
-    "https://www.intermedia.ru/news/407702",
     "https://www.rollingstone.com/music/music-news/kiss-end-of-the-road-tour-documentary-trailer-1235648469/",
     "https://stereogum.com/2515615/mia-joy-announces-new-album-star-echo-heavy-dove-hear-wings-of-desire/music/",
     "https://stereogum.com/2515683/macklemore-kicks-off-free-palestine-tour-with-hozier-kneecap-ed-sheerans-backing-band/news/",
@@ -790,7 +789,8 @@
     "https://www.nme.com/news/music/slipknot-embrace-samples-nickname-for-craig-jones-replacement-member-3979071",
     "https://www.billboard.com/music/awards/scl-awards-2027-nominees-list-taylor-swift-ludwig-goransson-1236407864/",
     "https://www.intermedia.ru/news/408839",
-    "https://www.rollingstone.com/music/music-news/justin-trudeau-katy-perry-dating-1235677915/"
+    "https://www.rollingstone.com/music/music-news/justin-trudeau-katy-perry-dating-1235677915/",
+    "https://www.intermedia.ru/news/408849"
   ],
   "releases": [
     "1.0.6",
@@ -804,7 +804,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 3,
-  "lastNewsSource": "Rolling Stone",
+  "lastNewsSource": "InterMedia",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1134,6 +1134,5 @@
   "featCta": 202,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-17T11",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-17T12"
 }
