@@ -388,7 +388,8 @@
     "d0a1da9f-46b3-11e9-aa55-52543be04c81",
     "17be0284-0ab4-453f-9e98-f674df46a919",
     "ex-fip-electro",
-    "96188fad-0601-11e8-ae97-52543be04c81"
+    "96188fad-0601-11e8-ae97-52543be04c81",
+    "692ae6f6-a6bd-4b69-991c-818a674b0e20"
   ],
   "news": [
     "https://www.rollingstone.com/music/music-news/kiss-end-of-the-road-tour-documentary-trailer-1235648469/",
@@ -1134,6 +1135,5 @@
   "featCta": 202,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-17T12",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-17T13"
 }
