@@ -395,8 +395,6 @@
     "8228966b-3488-465f-826f-ad30b8ba7630"
   ],
   "news": [
-    "https://stereogum.com/2515683/macklemore-kicks-off-free-palestine-tour-with-hozier-kneecap-ed-sheerans-backing-band/news/",
-    "https://pitchfork.com/story/shelved-david-bowie-concert-film-revived-for-immersive-live-show/",
     "https://www.intermedia.ru/news/407714",
     "https://pitchfork.com/story/listen-to-mj-lenderman-cover-lambchops-weakened/",
     "https://stereogum.com/2515638/the-healing-power-of-horses-announce-new-ep-8725-hear-xstick_xstick/music/",
@@ -794,7 +792,9 @@
     "https://www.rollingstone.com/music/music-news/justin-trudeau-katy-perry-dating-1235677915/",
     "https://www.intermedia.ru/news/408849",
     "https://www.nme.com/news/music/dua-lipa-allowed-to-sue-samsung-unauthorised-photo-millions-tv-boxes-3979215",
-    "https://www.billboard.com/music/country/morgan-wallen-ashton-kutcher-set-wager-for-football-game-1236409855/"
+    "https://www.billboard.com/music/country/morgan-wallen-ashton-kutcher-set-wager-for-football-game-1236409855/",
+    "https://www.intermedia.ru/news/408882",
+    "https://www.nme.com/news/music/keith-richards-sent-letter-to-tony-blair-encouraging-iraq-invasion-declassified-papers-reveal-3979293"
   ],
   "releases": [
     "1.0.6",
@@ -808,7 +808,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 3,
-  "lastNewsSource": "Billboard",
+  "lastNewsSource": "NME",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1141,6 +1141,5 @@
   "featCta": 206,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-18T11",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-18T12"
 }
