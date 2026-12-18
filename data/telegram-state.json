@@ -390,7 +390,8 @@
     "ex-fip-electro",
     "96188fad-0601-11e8-ae97-52543be04c81",
     "692ae6f6-a6bd-4b69-991c-818a674b0e20",
-    "ex-rp-mellow"
+    "ex-rp-mellow",
+    "01ff6b67-75cc-4d62-b54c-28f7cf7d4a11"
   ],
   "news": [
     "https://stereogum.com/2515615/mia-joy-announces-new-album-star-echo-heavy-dove-hear-wings-of-desire/music/",
@@ -1138,5 +1139,5 @@
   "featCta": 204,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-17T21"
+  "lastAutoKey": "2026-12-18T06"
 }
