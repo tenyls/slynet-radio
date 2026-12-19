@@ -400,7 +400,6 @@
     "99ac4423-0307-11ea-bbf2-52543be04c81"
   ],
   "news": [
-    "https://stereogum.com/2515638/the-healing-power-of-horses-announce-new-ep-8725-hear-xstick_xstick/music/",
     "https://stereogum.com/2515688/lambchops-new-songs-get-covered-on-demoed-ep-hear-mj-lendermans-weakened/music/",
     "https://stereogum.com/2515707/hum-announce-2027-tour/news/",
     "https://www.nme.com/news/music/white-house-tips-nicki-minaj-as-next-press-secretary-3974384?utm_source=rss&utm_medium=rss&utm_campaign=white-house-tips-nicki-minaj-as-next-press-secretary",
@@ -799,7 +798,8 @@
     "https://www.intermedia.ru/news/408882",
     "https://www.nme.com/news/music/keith-richards-sent-letter-to-tony-blair-encouraging-iraq-invasion-declassified-papers-reveal-3979293",
     "https://stereogum.com/2571463/rihanna-shooting-suspect-used-chatgpt-to-plan-attack-testimony-says/news/",
-    "https://www.intermedia.ru/news/408810"
+    "https://www.intermedia.ru/news/408810",
+    "https://www.nme.com/news/music/andy-king-talks-plans-fyre-festival-2-0-going-extra-mile-evian-water-3979395"
   ],
   "releases": [
     "1.0.6",
@@ -813,7 +813,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 3,
-  "lastNewsSource": "InterMedia",
+  "lastNewsSource": "NME",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1149,6 +1149,5 @@
   "featCta": 210,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-19T11",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-19T12"
 }
