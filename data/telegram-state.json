@@ -397,7 +397,8 @@
     "ee662a9d-fa14-4d70-8d1d-b101ed6da89f",
     "a8c3a4a2-f984-11e9-bbf2-52543be04c81",
     "ex-fip-metal",
-    "99ac4423-0307-11ea-bbf2-52543be04c81"
+    "99ac4423-0307-11ea-bbf2-52543be04c81",
+    "7a9787ef-210e-4915-b604-c5b1e63ed525"
   ],
   "news": [
     "https://stereogum.com/2515688/lambchops-new-songs-get-covered-on-demoed-ep-hear-mj-lendermans-weakened/music/",
@@ -1149,6 +1150,5 @@
   "featCta": 210,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-19T12",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-19T13"
 }
