@@ -401,7 +401,6 @@
     "7a9787ef-210e-4915-b604-c5b1e63ed525"
   ],
   "news": [
-    "https://stereogum.com/2515688/lambchops-new-songs-get-covered-on-demoed-ep-hear-mj-lendermans-weakened/music/",
     "https://stereogum.com/2515707/hum-announce-2027-tour/news/",
     "https://www.nme.com/news/music/white-house-tips-nicki-minaj-as-next-press-secretary-3974384?utm_source=rss&utm_medium=rss&utm_campaign=white-house-tips-nicki-minaj-as-next-press-secretary",
     "https://www.rollingstone.com/music/music-news/foo-fighters-jimmy-kimmel-window-taylor-hawkins-1235648487/",
@@ -800,7 +799,8 @@
     "https://www.nme.com/news/music/keith-richards-sent-letter-to-tony-blair-encouraging-iraq-invasion-declassified-papers-reveal-3979293",
     "https://stereogum.com/2571463/rihanna-shooting-suspect-used-chatgpt-to-plan-attack-testimony-says/news/",
     "https://www.intermedia.ru/news/408810",
-    "https://www.nme.com/news/music/andy-king-talks-plans-fyre-festival-2-0-going-extra-mile-evian-water-3979395"
+    "https://www.nme.com/news/music/andy-king-talks-plans-fyre-festival-2-0-going-extra-mile-evian-water-3979395",
+    "https://stereogum.com/2572738/faith-no-more-reunite-for-first-show-in-more-than-a-decade/news/"
   ],
   "releases": [
     "1.0.6",
@@ -814,7 +814,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 3,
-  "lastNewsSource": "NME",
+  "lastNewsSource": "Stereogum",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1151,6 +1151,5 @@
   "featCta": 211,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-19T16",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-19T17"
 }
