@@ -1,6 +1,5 @@
 {
   "stations": [
-    "b8601593-152a-429d-9cb2-5065cf7c0185",
     "ex-soma-thistle",
     "2ce23ee2-95c5-407d-9df8-54c3cdde2825",
     "ex-soma-deepspaceone",
@@ -399,7 +398,8 @@
     "ex-record-tsvetkov",
     "6cddaca1-f2c1-11e8-a471-52543be04c81",
     "5bc44bcd-7481-40e1-b503-bb92b936f4cf",
-    "f940cc74-1673-4bc8-adbc-832d5d51a012"
+    "f940cc74-1673-4bc8-adbc-832d5d51a012",
+    "0de82079-04e7-407b-b616-e0726eba5244"
   ],
   "news": [
     "https://www.nme.com/news/music/white-house-tips-nicki-minaj-as-next-press-secretary-3974384?utm_source=rss&utm_medium=rss&utm_campaign=white-house-tips-nicki-minaj-as-next-press-secretary",
@@ -1153,6 +1153,5 @@
   "featCta": 213,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-20T08",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-20T09"
 }
