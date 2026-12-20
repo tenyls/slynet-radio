@@ -1,6 +1,5 @@
 {
   "stations": [
-    "2ce23ee2-95c5-407d-9df8-54c3cdde2825",
     "ex-soma-deepspaceone",
     "248a7684-7e28-4912-9812-efefc2bba2e1",
     "a1189085-eed0-414c-b8d8-6652189767dd",
@@ -399,7 +398,8 @@
     "5bc44bcd-7481-40e1-b503-bb92b936f4cf",
     "f940cc74-1673-4bc8-adbc-832d5d51a012",
     "0de82079-04e7-407b-b616-e0726eba5244",
-    "78012206-1aa1-11e9-a80b-52543be04c81"
+    "78012206-1aa1-11e9-a80b-52543be04c81",
+    "44ee797f-b7c4-4f94-8853-ce9a9c8731ed"
   ],
   "news": [
     "https://stereogum.com/2515697/karly-hartzman-debuts-new-song-and-covers-neil-young-at-roy-cooper-rally/news/",
@@ -1156,6 +1156,5 @@
   "featCta": 216,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-20T20",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-20T21"
 }
