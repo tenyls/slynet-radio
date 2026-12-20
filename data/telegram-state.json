@@ -402,7 +402,6 @@
     "0de82079-04e7-407b-b616-e0726eba5244"
   ],
   "news": [
-    "https://www.nme.com/news/music/white-house-tips-nicki-minaj-as-next-press-secretary-3974384?utm_source=rss&utm_medium=rss&utm_campaign=white-house-tips-nicki-minaj-as-next-press-secretary",
     "https://www.rollingstone.com/music/music-news/foo-fighters-jimmy-kimmel-window-taylor-hawkins-1235648487/",
     "https://stereogum.com/2515697/karly-hartzman-debuts-new-song-and-covers-neil-young-at-roy-cooper-rally/news/",
     "https://www.rollingstone.com/music/music-news/metallica-kirk-hammett-edgar-allen-poe-the-raven-1235648680/",
@@ -801,7 +800,8 @@
     "https://www.intermedia.ru/news/408810",
     "https://www.nme.com/news/music/andy-king-talks-plans-fyre-festival-2-0-going-extra-mile-evian-water-3979395",
     "https://stereogum.com/2572738/faith-no-more-reunite-for-first-show-in-more-than-a-decade/news/",
-    "https://www.intermedia.ru/news/408825"
+    "https://www.intermedia.ru/news/408825",
+    "https://www.nme.com/news/music/watch-charli-xcx-camera-wall-of-sound-house-saturday-night-live-3979410"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 3,
-  "lastNewsSource": "InterMedia",
+  "lastNewsSource": "NME",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1154,6 +1154,5 @@
   "featCta": 214,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-20T11",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-20T12"
 }
