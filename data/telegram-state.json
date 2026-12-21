@@ -402,8 +402,6 @@
     "97d830f4-c35f-11e9-8502-52543be04c81"
   ],
   "news": [
-    "https://stereogum.com/2515697/karly-hartzman-debuts-new-song-and-covers-neil-young-at-roy-cooper-rally/news/",
-    "https://www.rollingstone.com/music/music-news/metallica-kirk-hammett-edgar-allen-poe-the-raven-1235648680/",
     "https://stereogum.com/2515714/factory-floor-announce-first-new-album-in-10-years-one-trip-hear-two-songs/music/",
     "https://www.intermedia.ru/news/407721",
     "https://pitchfork.com/story/neil-young-really-wants-trump-to-stop-playing-rockin-in-the-free-world/",
@@ -801,7 +799,9 @@
     "https://stereogum.com/2572738/faith-no-more-reunite-for-first-show-in-more-than-a-decade/news/",
     "https://www.intermedia.ru/news/408825",
     "https://www.nme.com/news/music/watch-charli-xcx-camera-wall-of-sound-house-saturday-night-live-3979410",
-    "https://stereogum.com/2574012/fievel-is-glauque-is-done/news/"
+    "https://stereogum.com/2574012/fievel-is-glauque-is-done/news/",
+    "https://www.intermedia.ru/news/408896",
+    "https://www.intermedia.ru/news/408840"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 4,
-  "lastNewsSource": "Stereogum",
+  "lastNewsSource": "InterMedia",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1156,6 +1156,5 @@
   "featCta": 216,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-21T06",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-21T07"
 }
