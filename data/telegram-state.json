@@ -402,7 +402,6 @@
     "7a49c017-1391-4e18-a4d8-a9bab58516e6"
   ],
   "news": [
-    "https://www.intermedia.ru/news/407721",
     "https://pitchfork.com/story/neil-young-really-wants-trump-to-stop-playing-rockin-in-the-free-world/",
     "https://stereogum.com/2515743/st-vincent-plays-fallon-with-marc-ribot-hannah-cohen-ella-hunt/news/",
     "https://stereogum.com/2515698/taylor-swift-nashville-songwriters-hall-of-fame-induction/news/",
@@ -801,7 +800,8 @@
     "https://stereogum.com/2574012/fievel-is-glauque-is-done/news/",
     "https://www.intermedia.ru/news/408896",
     "https://www.intermedia.ru/news/408840",
-    "https://www.nme.com/news/music/rihanna-recalls-shooting-ordeal-spirit-fell-out-of-body-dropped-to-floor-3979492"
+    "https://www.nme.com/news/music/rihanna-recalls-shooting-ordeal-spirit-fell-out-of-body-dropped-to-floor-3979492",
+    "https://www.billboard.com/pro/top-2026-music-lawsuits-doechii-gotye-prince-estate-battle/"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 4,
-  "lastNewsSource": "NME",
+  "lastNewsSource": "Billboard",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1158,6 +1158,5 @@
   "featCta": 219,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-21T16",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-21T17"
 }
