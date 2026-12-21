@@ -402,7 +402,6 @@
     "240d28b9-7858-48d2-a816-9cf8e1875fe8"
   ],
   "news": [
-    "https://stereogum.com/2515714/factory-floor-announce-first-new-album-in-10-years-one-trip-hear-two-songs/music/",
     "https://www.intermedia.ru/news/407721",
     "https://pitchfork.com/story/neil-young-really-wants-trump-to-stop-playing-rockin-in-the-free-world/",
     "https://stereogum.com/2515743/st-vincent-plays-fallon-with-marc-ribot-hannah-cohen-ella-hunt/news/",
@@ -801,7 +800,8 @@
     "https://www.nme.com/news/music/watch-charli-xcx-camera-wall-of-sound-house-saturday-night-live-3979410",
     "https://stereogum.com/2574012/fievel-is-glauque-is-done/news/",
     "https://www.intermedia.ru/news/408896",
-    "https://www.intermedia.ru/news/408840"
+    "https://www.intermedia.ru/news/408840",
+    "https://www.nme.com/news/music/rihanna-recalls-shooting-ordeal-spirit-fell-out-of-body-dropped-to-floor-3979492"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 4,
-  "lastNewsSource": "InterMedia",
+  "lastNewsSource": "NME",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1157,6 +1157,5 @@
   "featCta": 218,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-21T11",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-21T12"
 }
