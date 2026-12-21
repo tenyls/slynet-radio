@@ -1,6 +1,5 @@
 {
   "stations": [
-    "ex-fip-new",
     "ede55a22-f16e-4eb4-be1a-731816df3743",
     "59996d89-7bf3-4c1f-80b3-a141ac769fa3",
     "ex-record-jungle",
@@ -399,7 +398,8 @@
     "44ee797f-b7c4-4f94-8853-ce9a9c8731ed",
     "a3a695be-35ba-4a1a-b8e7-d90815f4b942",
     "97d830f4-c35f-11e9-8502-52543be04c81",
-    "240d28b9-7858-48d2-a816-9cf8e1875fe8"
+    "240d28b9-7858-48d2-a816-9cf8e1875fe8",
+    "7a49c017-1391-4e18-a4d8-a9bab58516e6"
   ],
   "news": [
     "https://www.intermedia.ru/news/407721",
@@ -1157,6 +1157,5 @@
   "featCta": 218,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-21T12",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-21T13"
 }
