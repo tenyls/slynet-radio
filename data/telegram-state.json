@@ -1,6 +1,5 @@
 {
   "stations": [
-    "a1189085-eed0-414c-b8d8-6652189767dd",
     "ex-fip-new",
     "ede55a22-f16e-4eb4-be1a-731816df3743",
     "59996d89-7bf3-4c1f-80b3-a141ac769fa3",
@@ -399,7 +398,8 @@
     "78012206-1aa1-11e9-a80b-52543be04c81",
     "44ee797f-b7c4-4f94-8853-ce9a9c8731ed",
     "a3a695be-35ba-4a1a-b8e7-d90815f4b942",
-    "97d830f4-c35f-11e9-8502-52543be04c81"
+    "97d830f4-c35f-11e9-8502-52543be04c81",
+    "240d28b9-7858-48d2-a816-9cf8e1875fe8"
   ],
   "news": [
     "https://stereogum.com/2515714/factory-floor-announce-first-new-album-in-10-years-one-trip-hear-two-songs/music/",
@@ -1156,6 +1156,5 @@
   "featCta": 217,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-21T08",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-21T09"
 }
