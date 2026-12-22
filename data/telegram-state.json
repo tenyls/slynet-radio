@@ -1,6 +1,5 @@
 {
   "stations": [
-    "09f8922f-56bb-41bd-ad35-a7e54c5520e3",
     "daa9dfac-9b2a-41ff-b65e-3090a2b26cee",
     "ex-fip-world",
     "4f5d2b6c-6664-49e4-8e83-793d69adb3bc",
@@ -399,7 +398,8 @@
     "7a49c017-1391-4e18-a4d8-a9bab58516e6",
     "be9dcb42-f365-11e8-a471-52543be04c81",
     "1a4914a2-f35f-11e8-a471-52543be04c81",
-    "10f16cf6-bc45-4b67-8f17-9758f249a61a"
+    "10f16cf6-bc45-4b67-8f17-9758f249a61a",
+    "c6c669a7-6db3-42e2-a38d-02405e882699"
   ],
   "news": [
     "https://stereogum.com/2515698/taylor-swift-nashville-songwriters-hall-of-fame-induction/news/",
@@ -1159,6 +1159,5 @@
   "featCta": 221,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-22T08",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-22T09"
 }
