@@ -402,7 +402,6 @@
     "c6c669a7-6db3-42e2-a38d-02405e882699"
   ],
   "news": [
-    "https://stereogum.com/2515698/taylor-swift-nashville-songwriters-hall-of-fame-induction/news/",
     "https://stereogum.com/2515731/titus-andronicus-eric-harm-announces-debut-solo-album-produced-by-patrick-stickles/music/",
     "https://pitchfork.com/story/8-new-albums-you-should-listen-to-now-diiv-queens-of-the-stone-age/",
     "https://www.rollingstone.com/music/music-news/beyonce-super-bowl-halftime-show-flashback-1235648558/",
@@ -801,7 +800,8 @@
     "https://www.nme.com/news/music/rihanna-recalls-shooting-ordeal-spirit-fell-out-of-body-dropped-to-floor-3979492",
     "https://www.billboard.com/pro/top-2026-music-lawsuits-doechii-gotye-prince-estate-battle/",
     "https://www.intermedia.ru/news/408929",
-    "https://www.intermedia.ru/news/408858"
+    "https://www.intermedia.ru/news/408858",
+    "https://www.nme.com/news/music/spinal-tap-study-finds-heavy-metal-singers-more-cursed-than-drummers-3979636"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 4,
-  "lastNewsSource": "InterMedia",
+  "lastNewsSource": "NME",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1160,5 +1160,5 @@
   "featCta": 222,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-22T11"
+  "lastAutoKey": "2026-12-22T12"
 }
