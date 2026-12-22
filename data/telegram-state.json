@@ -402,8 +402,6 @@
     "10f16cf6-bc45-4b67-8f17-9758f249a61a"
   ],
   "news": [
-    "https://pitchfork.com/story/neil-young-really-wants-trump-to-stop-playing-rockin-in-the-free-world/",
-    "https://stereogum.com/2515743/st-vincent-plays-fallon-with-marc-ribot-hannah-cohen-ella-hunt/news/",
     "https://stereogum.com/2515698/taylor-swift-nashville-songwriters-hall-of-fame-induction/news/",
     "https://stereogum.com/2515731/titus-andronicus-eric-harm-announces-debut-solo-album-produced-by-patrick-stickles/music/",
     "https://pitchfork.com/story/8-new-albums-you-should-listen-to-now-diiv-queens-of-the-stone-age/",
@@ -801,7 +799,9 @@
     "https://www.intermedia.ru/news/408896",
     "https://www.intermedia.ru/news/408840",
     "https://www.nme.com/news/music/rihanna-recalls-shooting-ordeal-spirit-fell-out-of-body-dropped-to-floor-3979492",
-    "https://www.billboard.com/pro/top-2026-music-lawsuits-doechii-gotye-prince-estate-battle/"
+    "https://www.billboard.com/pro/top-2026-music-lawsuits-doechii-gotye-prince-estate-battle/",
+    "https://www.intermedia.ru/news/408929",
+    "https://www.intermedia.ru/news/408858"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 4,
-  "lastNewsSource": "Billboard",
+  "lastNewsSource": "InterMedia",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1159,6 +1159,5 @@
   "featCta": 220,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-22T06",
-  "vkError": "опубликовано без картинки: wall.post 100: One of the parameters specified was missing or invalid: Violated: link_photo_sizing_rule. No photo given"
+  "lastAutoKey": "2026-12-22T07"
 }
