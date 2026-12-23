@@ -1,6 +1,5 @@
 {
   "stations": [
-    "ae7694a3-d499-11e9-a861-52543be04c81",
     "ex-record-gold",
     "7a72aa80-3902-4d73-a548-db81ac780240",
     "96474496-0601-11e8-ae97-52543be04c81",
@@ -399,7 +398,8 @@
     "717e3749-b9e8-4497-bd6a-61ccec935922",
     "434e2a5c-cd6c-11e9-8502-52543be04c81",
     "decf0c5d-aec6-11e9-88f4-52543be04c81",
-    "ea4bc0ca-1cd0-43f0-b774-b7ae520a5615"
+    "ea4bc0ca-1cd0-43f0-b774-b7ae520a5615",
+    "f65fa9c0-d36a-414e-917f-2532bdc144ab"
   ],
   "news": [
     "https://stereogum.com/2515261/album-of-the-week-diiv-zirp/reviews/album-of-the-week/",
@@ -1164,5 +1164,5 @@
   "featCta": 227,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-23T17"
+  "lastAutoKey": "2026-12-23T18"
 }
