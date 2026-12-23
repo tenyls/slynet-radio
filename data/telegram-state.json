@@ -402,7 +402,6 @@
     "ea4bc0ca-1cd0-43f0-b774-b7ae520a5615"
   ],
   "news": [
-    "https://www.billboard.com/pro/my-chemical-romance-drop-dallas-cowboys-cheerleader-outfits/",
     "https://stereogum.com/2515261/album-of-the-week-diiv-zirp/reviews/album-of-the-week/",
     "https://www.billboard.com/music/rb-hip-hop/jay-z-super-bowl-halftime-show-poll-which-songs-should-play-1236369127/",
     "https://www.billboard.com/culture/tv-film/ice-cube-last-friday-director-1236369211/",
@@ -801,7 +800,8 @@
     "https://www.billboard.com/video/chxrrys-look-maybe-were-next/",
     "https://www.intermedia.ru/news/408958",
     "https://www.intermedia.ru/news/408893",
-    "https://www.nme.com/news/music/sex-pistols-feat-frank-carter-promise-update-on-cancelled-london-dates-we-cant-wait-to-play-these-shows-3979758"
+    "https://www.nme.com/news/music/sex-pistols-feat-frank-carter-promise-update-on-cancelled-london-dates-we-cant-wait-to-play-these-shows-3979758",
+    "https://www.billboard.com/culture/brand-studio/chxrry-maybe-were-next-makeup-essentials-1236412517/"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 4,
-  "lastNewsSource": "NME",
+  "lastNewsSource": "Billboard",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1164,5 +1164,5 @@
   "featCta": 227,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-23T16"
+  "lastAutoKey": "2026-12-23T17"
 }
