@@ -402,8 +402,6 @@
     "434e2a5c-cd6c-11e9-8502-52543be04c81"
   ],
   "news": [
-    "https://pitchfork.com/story/8-new-albums-you-should-listen-to-now-diiv-queens-of-the-stone-age/",
-    "https://www.rollingstone.com/music/music-news/beyonce-super-bowl-halftime-show-flashback-1235648558/",
     "https://pitchfork.com/story/brakence-sets-2027-north-american-tour/",
     "https://www.billboard.com/pro/my-chemical-romance-drop-dallas-cowboys-cheerleader-outfits/",
     "https://stereogum.com/2515261/album-of-the-week-diiv-zirp/reviews/album-of-the-week/",
@@ -801,7 +799,9 @@
     "https://www.intermedia.ru/news/408929",
     "https://www.intermedia.ru/news/408858",
     "https://www.nme.com/news/music/spinal-tap-study-finds-heavy-metal-singers-more-cursed-than-drummers-3979636",
-    "https://www.billboard.com/video/chxrrys-look-maybe-were-next/"
+    "https://www.billboard.com/video/chxrrys-look-maybe-were-next/",
+    "https://www.intermedia.ru/news/408958",
+    "https://www.intermedia.ru/news/408893"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 4,
-  "lastNewsSource": "Billboard",
+  "lastNewsSource": "InterMedia",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1162,5 +1162,5 @@
   "featCta": 224,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-23T06"
+  "lastAutoKey": "2026-12-23T07"
 }
