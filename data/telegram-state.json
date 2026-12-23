@@ -402,7 +402,6 @@
     "decf0c5d-aec6-11e9-88f4-52543be04c81"
   ],
   "news": [
-    "https://pitchfork.com/story/brakence-sets-2027-north-american-tour/",
     "https://www.billboard.com/pro/my-chemical-romance-drop-dallas-cowboys-cheerleader-outfits/",
     "https://stereogum.com/2515261/album-of-the-week-diiv-zirp/reviews/album-of-the-week/",
     "https://www.billboard.com/music/rb-hip-hop/jay-z-super-bowl-halftime-show-poll-which-songs-should-play-1236369127/",
@@ -801,7 +800,8 @@
     "https://www.nme.com/news/music/spinal-tap-study-finds-heavy-metal-singers-more-cursed-than-drummers-3979636",
     "https://www.billboard.com/video/chxrrys-look-maybe-were-next/",
     "https://www.intermedia.ru/news/408958",
-    "https://www.intermedia.ru/news/408893"
+    "https://www.intermedia.ru/news/408893",
+    "https://www.nme.com/news/music/sex-pistols-feat-frank-carter-promise-update-on-cancelled-london-dates-we-cant-wait-to-play-these-shows-3979758"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 4,
-  "lastNewsSource": "InterMedia",
+  "lastNewsSource": "NME",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1163,5 +1163,5 @@
   "featCta": 226,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-23T11"
+  "lastAutoKey": "2026-12-23T12"
 }
