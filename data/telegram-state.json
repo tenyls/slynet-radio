@@ -1,6 +1,5 @@
 {
   "stations": [
-    "ece826dd-3eba-4c89-ab1c-24e34bfc6407",
     "ae7694a3-d499-11e9-a861-52543be04c81",
     "ex-record-gold",
     "7a72aa80-3902-4d73-a548-db81ac780240",
@@ -399,7 +398,8 @@
     "e35cc9bb-18e7-411e-b4c0-4707cd2a701d",
     "717e3749-b9e8-4497-bd6a-61ccec935922",
     "434e2a5c-cd6c-11e9-8502-52543be04c81",
-    "decf0c5d-aec6-11e9-88f4-52543be04c81"
+    "decf0c5d-aec6-11e9-88f4-52543be04c81",
+    "ea4bc0ca-1cd0-43f0-b774-b7ae520a5615"
   ],
   "news": [
     "https://www.billboard.com/pro/my-chemical-romance-drop-dallas-cowboys-cheerleader-outfits/",
@@ -1163,5 +1163,5 @@
   "featCta": 226,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-23T12"
+  "lastAutoKey": "2026-12-23T13"
 }
