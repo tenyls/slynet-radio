@@ -1,6 +1,5 @@
 {
   "stations": [
-    "e4f6d392-f704-4cf0-8d26-9c931cebeaf6",
     "ex-record-guetta",
     "ece826dd-3eba-4c89-ab1c-24e34bfc6407",
     "ae7694a3-d499-11e9-a861-52543be04c81",
@@ -399,7 +398,8 @@
     "c6c669a7-6db3-42e2-a38d-02405e882699",
     "f6c8a82e-67f5-4bf0-8358-5872c23bbabd",
     "e35cc9bb-18e7-411e-b4c0-4707cd2a701d",
-    "717e3749-b9e8-4497-bd6a-61ccec935922"
+    "717e3749-b9e8-4497-bd6a-61ccec935922",
+    "434e2a5c-cd6c-11e9-8502-52543be04c81"
   ],
   "news": [
     "https://pitchfork.com/story/8-new-albums-you-should-listen-to-now-diiv-queens-of-the-stone-age/",
@@ -1162,5 +1162,5 @@
   "featCta": 224,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-22T21"
+  "lastAutoKey": "2026-12-23T06"
 }
