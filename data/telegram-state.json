@@ -1,6 +1,5 @@
 {
   "stations": [
-    "ex-record-guetta",
     "ece826dd-3eba-4c89-ab1c-24e34bfc6407",
     "ae7694a3-d499-11e9-a861-52543be04c81",
     "ex-record-gold",
@@ -399,7 +398,8 @@
     "f6c8a82e-67f5-4bf0-8358-5872c23bbabd",
     "e35cc9bb-18e7-411e-b4c0-4707cd2a701d",
     "717e3749-b9e8-4497-bd6a-61ccec935922",
-    "434e2a5c-cd6c-11e9-8502-52543be04c81"
+    "434e2a5c-cd6c-11e9-8502-52543be04c81",
+    "decf0c5d-aec6-11e9-88f4-52543be04c81"
   ],
   "news": [
     "https://pitchfork.com/story/brakence-sets-2027-north-american-tour/",
@@ -1162,5 +1162,5 @@
   "featCta": 225,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-23T08"
+  "lastAutoKey": "2026-12-23T09"
 }
