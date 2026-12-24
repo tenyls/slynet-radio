@@ -1,6 +1,5 @@
 {
   "stations": [
-    "96474496-0601-11e8-ae97-52543be04c81",
     "ex-record-mini",
     "d037031b-f31e-4298-b36e-654eaad6416e",
     "bb38c058-7757-48e7-a73e-ccdc4fad7d2e",
@@ -399,7 +398,8 @@
     "ea4bc0ca-1cd0-43f0-b774-b7ae520a5615",
     "f65fa9c0-d36a-414e-917f-2532bdc144ab",
     "1e2b95f7-ce30-4750-913e-063d2d3f5930",
-    "71fc0b8a-1ea0-4383-a246-01dbe1909241"
+    "71fc0b8a-1ea0-4383-a246-01dbe1909241",
+    "287e1c64-b9d5-49b3-b47e-cf9f9e2503ac"
   ],
   "news": [
     "https://www.billboard.com/music/rb-hip-hop/jay-z-super-bowl-halftime-show-poll-which-songs-should-play-1236369127/",
@@ -1165,5 +1165,5 @@
   "featCta": 229,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-24T08"
+  "lastAutoKey": "2026-12-24T09"
 }
