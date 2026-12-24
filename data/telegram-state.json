@@ -1,6 +1,5 @@
 {
   "stations": [
-    "bb38c058-7757-48e7-a73e-ccdc4fad7d2e",
     "ex-record-rapclassics",
     "961bf014-0601-11e8-ae97-52543be04c81",
     "8407749b-aa65-4aee-b503-bd6e196bea9d",
@@ -399,7 +398,8 @@
     "71fc0b8a-1ea0-4383-a246-01dbe1909241",
     "287e1c64-b9d5-49b3-b47e-cf9f9e2503ac",
     "b2cbd1fd-275d-432a-8b20-37dcb3572315",
-    "54e4b1de-0156-4972-a14e-580111522b44"
+    "54e4b1de-0156-4972-a14e-580111522b44",
+    "f4a8cecb-87d6-4034-afce-722732a5eb0b"
   ],
   "news": [
     "https://www.billboard.com/pro/bts-arirang-tour-brazil-live-nation-probed-reduced-screens/",
@@ -1168,5 +1168,5 @@
   "featCta": 232,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-24T20"
+  "lastAutoKey": "2026-12-24T21"
 }
