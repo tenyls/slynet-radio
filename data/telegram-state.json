@@ -1,6 +1,5 @@
 {
   "stations": [
-    "ex-record-mini",
     "d037031b-f31e-4298-b36e-654eaad6416e",
     "bb38c058-7757-48e7-a73e-ccdc4fad7d2e",
     "ex-record-rapclassics",
@@ -399,7 +398,8 @@
     "f65fa9c0-d36a-414e-917f-2532bdc144ab",
     "1e2b95f7-ce30-4750-913e-063d2d3f5930",
     "71fc0b8a-1ea0-4383-a246-01dbe1909241",
-    "287e1c64-b9d5-49b3-b47e-cf9f9e2503ac"
+    "287e1c64-b9d5-49b3-b47e-cf9f9e2503ac",
+    "b2cbd1fd-275d-432a-8b20-37dcb3572315"
   ],
   "news": [
     "https://www.billboard.com/culture/tv-film/ice-cube-last-friday-director-1236369211/",
@@ -1166,5 +1166,5 @@
   "featCta": 230,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-24T12"
+  "lastAutoKey": "2026-12-24T13"
 }
