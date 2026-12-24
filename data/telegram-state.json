@@ -1147,9 +1147,10 @@
     "1793919741",
     "1793919101",
     "1793913210",
-    "1793920602"
+    "1793920602",
+    "1793920747"
   ],
-  "camIndex": 5,
+  "camIndex": 6,
   "vkVia": "link",
   "featRecent": [
     "android",
@@ -1165,5 +1166,5 @@
   "featCta": 229,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-24T09"
+  "lastAutoKey": "2026-12-24T10"
 }
