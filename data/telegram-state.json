@@ -1,6 +1,5 @@
 {
   "stations": [
-    "961bf014-0601-11e8-ae97-52543be04c81",
     "8407749b-aa65-4aee-b503-bd6e196bea9d",
     "ex-record-ruszima",
     "6b687628-4aea-47ac-a5e6-1104e92f9791",
@@ -399,7 +398,8 @@
     "b2cbd1fd-275d-432a-8b20-37dcb3572315",
     "54e4b1de-0156-4972-a14e-580111522b44",
     "f4a8cecb-87d6-4034-afce-722732a5eb0b",
-    "c86eed65-a2e3-45fa-a67f-62d98bd91e3a"
+    "c86eed65-a2e3-45fa-a67f-62d98bd91e3a",
+    "ae209b3a-d20a-48f2-b303-22d68e385bf4"
   ],
   "news": [
     "https://stereogum.com/2515774/my-chemical-romance-bow-to-pressure-from-dallas-cowboys-cheerleaders/news/",
@@ -1168,5 +1168,5 @@
   "featCta": 233,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-25T08"
+  "lastAutoKey": "2026-12-25T09"
 }
