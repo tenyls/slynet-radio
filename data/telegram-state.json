@@ -402,7 +402,6 @@
     "ae209b3a-d20a-48f2-b303-22d68e385bf4"
   ],
   "news": [
-    "https://stereogum.com/2515774/my-chemical-romance-bow-to-pressure-from-dallas-cowboys-cheerleaders/news/",
     "https://www.billboard.com/music/music-news/harry-styles-casts-engaged-fans-coming-up-roses-video-1236369207/",
     "https://www.billboard.com/music/rock/foo-fighters-blast-from-the-past-kimmel-watch-1236369494/",
     "https://www.intermedia.ru/news/407726",
@@ -801,7 +800,8 @@
     "https://www.intermedia.ru/news/408898",
     "https://www.billboard.com/music/chart-beat/quevedo-elvis-crespo-la-graciosa-no-1-tropical-airplay-1236413184/",
     "https://stereogum.com/2640975/the-top-40-pop-songs-of-2026/lists/year-in-review/2026-in-review/",
-    "https://www.intermedia.ru/news/409000"
+    "https://www.intermedia.ru/news/409000",
+    "https://www.nme.com/news/music/rosalia-releases-lux-world-tour-concert-film-for-christmas-heres-how-to-watch-3979904"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 4,
-  "lastNewsSource": "InterMedia",
+  "lastNewsSource": "NME",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1169,5 +1169,5 @@
   "featCta": 234,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-25T11"
+  "lastAutoKey": "2026-12-25T12"
 }
