@@ -1,7 +1,5 @@
 {
   "stations": [
-    "8407749b-aa65-4aee-b503-bd6e196bea9d",
-    "ex-record-ruszima",
     "6b687628-4aea-47ac-a5e6-1104e92f9791",
     "3b82cb4a-840b-4c3c-99bc-e0ba2ea4aa26",
     "ex-record-live-dj-sets",
@@ -399,7 +397,9 @@
     "54e4b1de-0156-4972-a14e-580111522b44",
     "f4a8cecb-87d6-4034-afce-722732a5eb0b",
     "c86eed65-a2e3-45fa-a67f-62d98bd91e3a",
-    "ae209b3a-d20a-48f2-b303-22d68e385bf4"
+    "ae209b3a-d20a-48f2-b303-22d68e385bf4",
+    "d047a6ef-43eb-4a99-8903-7ae1216a8c51",
+    "4b96ce1a-bb77-4bcc-be59-be493608631e"
   ],
   "news": [
     "https://www.billboard.com/music/music-news/harry-styles-casts-engaged-fans-coming-up-roses-video-1236369207/",
@@ -1169,5 +1169,5 @@
   "featCta": 234,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-25T12"
+  "lastAutoKey": "2026-12-25T13"
 }
