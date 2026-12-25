@@ -1,6 +1,5 @@
 {
   "stations": [
-    "6b687628-4aea-47ac-a5e6-1104e92f9791",
     "3b82cb4a-840b-4c3c-99bc-e0ba2ea4aa26",
     "ex-record-live-dj-sets",
     "e828da35-4677-45b4-ae9a-36f52a788f21",
@@ -399,7 +398,8 @@
     "c86eed65-a2e3-45fa-a67f-62d98bd91e3a",
     "ae209b3a-d20a-48f2-b303-22d68e385bf4",
     "d047a6ef-43eb-4a99-8903-7ae1216a8c51",
-    "4b96ce1a-bb77-4bcc-be59-be493608631e"
+    "4b96ce1a-bb77-4bcc-be59-be493608631e",
+    "9444224b-57a8-4ff4-822d-fadb7fcb14c2"
   ],
   "news": [
     "https://www.billboard.com/music/rock/foo-fighters-blast-from-the-past-kimmel-watch-1236369494/",
@@ -1170,5 +1170,5 @@
   "featCta": 235,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-25T17"
+  "lastAutoKey": "2026-12-25T18"
 }
