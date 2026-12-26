@@ -1159,18 +1159,18 @@
   "camIndex": 12,
   "vkVia": "link",
   "featRecent": [
-    "telegram",
     "history",
     "viz",
     "quality",
     "bass",
     "globe",
     "exclusive",
-    "search"
+    "search",
+    "country"
   ],
-  "featStyle": 5,
-  "featCta": 237,
+  "featStyle": 6,
+  "featCta": 238,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-26T10"
+  "lastAutoKey": "2026-12-26T11"
 }
