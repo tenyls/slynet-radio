@@ -402,8 +402,6 @@
     "539a8e43-7b74-40d3-8b79-11ea1db69ee2"
   ],
   "news": [
-    "https://www.intermedia.ru/news/407726",
-    "https://www.intermedia.ru/news/407657",
     "https://www.billboard.com/music/music-news/abba-mamma-mia-the-party-australia-2027-1236369485/",
     "https://www.intermedia.ru/news/407724",
     "https://www.intermedia.ru/news/407720",
@@ -801,7 +799,9 @@
     "https://www.intermedia.ru/news/409000",
     "https://www.nme.com/news/music/rosalia-releases-lux-world-tour-concert-film-for-christmas-heres-how-to-watch-3979904",
     "https://stereogum.com/2644799/califone-surprise-release-deceleration-three-23-years-after-previous-installment/music/",
-    "https://www.intermedia.ru/news/408925"
+    "https://www.intermedia.ru/news/408925",
+    "https://www.billboard.com/culture/product-recommendations/la-rams-seattle-seahawks-watch-nfl-christmas-live-online-free-1236412972/",
+    "https://stereogum.com/2644808/jane-remover-push/music/"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 4,
-  "lastNewsSource": "InterMedia",
+  "lastNewsSource": "Stereogum",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1172,5 +1172,5 @@
   "featCta": 238,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-26T11"
+  "lastAutoKey": "2026-12-26T12"
 }
