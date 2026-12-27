@@ -1,6 +1,5 @@
 {
   "stations": [
-    "1c3e8be2-5b14-4933-bad3-87cbc227cba4",
     "2e5c08e4-ab83-4036-baf6-339aeffcb3b8",
     "ex-record-dream",
     "743889d5-5472-4e9f-ac61-5f0f04e7efa8",
@@ -399,7 +398,8 @@
     "87906f1e-5f82-4b86-9865-69e8eab8a69a",
     "4a9014c5-9892-4762-bc6d-46ff9eacec2f",
     "b6240170-f81f-4fc7-9183-5f9ebbe8b8d8",
-    "8f37c5fe-76b0-435f-9701-b44b6904106b"
+    "8f37c5fe-76b0-435f-9701-b44b6904106b",
+    "29bb5edf-90da-46ce-b001-f89e3b0af8fd"
   ],
   "news": [
     "https://www.billboard.com/pro/bmg-signs-australia-parcels-global-publishing-deal/",
@@ -1175,5 +1175,5 @@
   "featCta": 242,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-27T12"
+  "lastAutoKey": "2026-12-27T13"
 }
