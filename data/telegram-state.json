@@ -402,7 +402,6 @@
     "29bb5edf-90da-46ce-b001-f89e3b0af8fd"
   ],
   "news": [
-    "https://www.billboard.com/pro/bmg-signs-australia-parcels-global-publishing-deal/",
     "https://www.intermedia.ru/news/407664",
     "https://www.intermedia.ru/news/407725",
     "https://www.billboard.com/pro/zara-larsson-smashes-venue-record-nz-spark-arena/",
@@ -801,7 +800,8 @@
     "https://stereogum.com/2644808/jane-remover-push/music/",
     "https://www.billboard.com/music/chart-beat/wham-uk-christmas-number-one-last-christmas-chart-1236413537/",
     "https://www.intermedia.ru/news/408980",
-    "https://www.nme.com/news/music/australia-beyond-the-valley-festival-cancels-first-two-days-extreme-heat-bushfire-risk-3979937"
+    "https://www.nme.com/news/music/australia-beyond-the-valley-festival-cancels-first-two-days-extreme-heat-bushfire-risk-3979937",
+    "https://stereogum.com/2648486/greg-roberts-of-big-audio-dynamite-dreadzone-dead-at-70/news/"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 4,
-  "lastNewsSource": "NME",
+  "lastNewsSource": "Stereogum",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1176,5 +1176,5 @@
   "featCta": 243,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-27T16"
+  "lastAutoKey": "2026-12-27T17"
 }
