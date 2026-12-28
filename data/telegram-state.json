@@ -402,7 +402,6 @@
     "ffd351fe-219e-4c6e-b14f-9c2e02fbe45e"
   ],
   "news": [
-    "https://www.intermedia.ru/news/407725",
     "https://www.billboard.com/pro/zara-larsson-smashes-venue-record-nz-spark-arena/",
     "https://www.billboard.com/pro/billboard-latin-music-awards-2026-ratings-hit/",
     "https://www.billboard.com/media/podcasts/2027-best-new-artist-grammy-race-discussion-pop-shop-podcast-1236369387/",
@@ -801,7 +800,8 @@
     "https://www.intermedia.ru/news/408980",
     "https://www.nme.com/news/music/australia-beyond-the-valley-festival-cancels-first-two-days-extreme-heat-bushfire-risk-3979937",
     "https://stereogum.com/2648486/greg-roberts-of-big-audio-dynamite-dreadzone-dead-at-70/news/",
-    "https://www.intermedia.ru/news/409010"
+    "https://www.intermedia.ru/news/409010",
+    "https://www.nme.com/news/music/the-killers-dave-keuning-undergo-heart-surgery-surviving-life-threatening-stroke-3979956"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 1,
-  "lastNewsSource": "InterMedia",
+  "lastNewsSource": "NME",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1178,5 +1178,5 @@
   "featCta": 246,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-28T11"
+  "lastAutoKey": "2026-12-28T12"
 }
