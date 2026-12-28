@@ -1,6 +1,5 @@
 {
   "stations": [
-    "ex-record-vip",
     "c8cfc213-6a39-4b45-b925-3c6acb3f8b68",
     "5a4eb5bc-7fbd-43fb-a6a4-cc4517ce6ac4",
     "ex-record-uk-garage",
@@ -399,7 +398,8 @@
     "1f3700b5-4875-4bdf-986d-1dcaa4e8dfbe",
     "4b2e077c-dd76-44de-a274-b0ca105fb879",
     "ffd351fe-219e-4c6e-b14f-9c2e02fbe45e",
-    "9e535cb5-1bfd-4f83-9c3f-13571d01a487"
+    "9e535cb5-1bfd-4f83-9c3f-13571d01a487",
+    "29010f42-faef-4a9e-b15c-3ad1613b45cb"
   ],
   "news": [
     "https://www.billboard.com/pro/billboard-latin-music-awards-2026-ratings-hit/",
@@ -1179,5 +1179,5 @@
   "featCta": 247,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-28T17"
+  "lastAutoKey": "2026-12-28T18"
 }
