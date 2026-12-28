@@ -1,6 +1,5 @@
 {
   "stations": [
-    "ex-record-dream",
     "743889d5-5472-4e9f-ac61-5f0f04e7efa8",
     "9619e894-0601-11e8-ae97-52543be04c81",
     "ex-record-vip",
@@ -399,7 +398,8 @@
     "b6240170-f81f-4fc7-9183-5f9ebbe8b8d8",
     "8f37c5fe-76b0-435f-9701-b44b6904106b",
     "29bb5edf-90da-46ce-b001-f89e3b0af8fd",
-    "1f3700b5-4875-4bdf-986d-1dcaa4e8dfbe"
+    "1f3700b5-4875-4bdf-986d-1dcaa4e8dfbe",
+    "4b2e077c-dd76-44de-a274-b0ca105fb879"
   ],
   "news": [
     "https://www.intermedia.ru/news/407664",
@@ -1177,5 +1177,5 @@
   "featCta": 244,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-27T21"
+  "lastAutoKey": "2026-12-28T06"
 }
