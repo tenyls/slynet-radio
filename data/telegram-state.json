@@ -1,6 +1,5 @@
 {
   "stations": [
-    "ex-record-uk-garage",
     "698edc0e-7027-11ea-b1cf-52543be04c81",
     "8c0a93e5-7e5a-499d-85eb-347e40445ad1",
     "ex-record-mix",
@@ -399,7 +398,8 @@
     "9e535cb5-1bfd-4f83-9c3f-13571d01a487",
     "29010f42-faef-4a9e-b15c-3ad1613b45cb",
     "9e3b0f8e-95d3-11e9-a605-52543be04c81",
-    "787eda99-1532-4ee0-b14e-fdb88ec71530"
+    "787eda99-1532-4ee0-b14e-fdb88ec71530",
+    "d848587e-0117-4ecb-8b0e-33dfb1a8acca"
   ],
   "news": [
     "https://www.billboard.com/media/podcasts/2027-best-new-artist-grammy-race-discussion-pop-shop-podcast-1236369387/",
@@ -1180,5 +1180,5 @@
   "featCta": 249,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-29T08"
+  "lastAutoKey": "2026-12-29T09"
 }
