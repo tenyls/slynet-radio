@@ -402,7 +402,6 @@
     "d848587e-0117-4ecb-8b0e-33dfb1a8acca"
   ],
   "news": [
-    "https://www.billboard.com/media/podcasts/2027-best-new-artist-grammy-race-discussion-pop-shop-podcast-1236369387/",
     "https://www.intermedia.ru/news/407730",
     "https://www.nme.com/news/music/check-out-chvrches-tender-single-overthinker-3974410?utm_source=rss&utm_medium=rss&utm_campaign=check-out-chvrches-tender-single-overthinker",
     "https://www.intermedia.ru/news/407728",
@@ -801,7 +800,8 @@
     "https://www.intermedia.ru/news/409010",
     "https://www.nme.com/news/music/the-killers-dave-keuning-undergo-heart-surgery-surviving-life-threatening-stroke-3979956",
     "https://pitchfork.com/story/future-sued-by-ex-girlfriend-alleging-rape-and-domestic-violence/",
-    "https://www.intermedia.ru/news/409060"
+    "https://www.intermedia.ru/news/409060",
+    "https://www.nme.com/news/music/harry-styles-shares-behind-the-scenes-film-berlin-berlin-making-of-album-3979999"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 1,
-  "lastNewsSource": "InterMedia",
+  "lastNewsSource": "NME",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1181,5 +1181,5 @@
   "featCta": 250,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-29T11"
+  "lastAutoKey": "2026-12-29T12"
 }
