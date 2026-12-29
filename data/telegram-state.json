@@ -402,7 +402,6 @@
     "787eda99-1532-4ee0-b14e-fdb88ec71530"
   ],
   "news": [
-    "https://www.billboard.com/pro/billboard-latin-music-awards-2026-ratings-hit/",
     "https://www.billboard.com/media/podcasts/2027-best-new-artist-grammy-race-discussion-pop-shop-podcast-1236369387/",
     "https://www.intermedia.ru/news/407730",
     "https://www.nme.com/news/music/check-out-chvrches-tender-single-overthinker-3974410?utm_source=rss&utm_medium=rss&utm_campaign=check-out-chvrches-tender-single-overthinker",
@@ -801,7 +800,8 @@
     "https://stereogum.com/2648486/greg-roberts-of-big-audio-dynamite-dreadzone-dead-at-70/news/",
     "https://www.intermedia.ru/news/409010",
     "https://www.nme.com/news/music/the-killers-dave-keuning-undergo-heart-surgery-surviving-life-threatening-stroke-3979956",
-    "https://pitchfork.com/story/future-sued-by-ex-girlfriend-alleging-rape-and-domestic-violence/"
+    "https://pitchfork.com/story/future-sued-by-ex-girlfriend-alleging-rape-and-domestic-violence/",
+    "https://www.intermedia.ru/news/409060"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 1,
-  "lastNewsSource": "Pitchfork",
+  "lastNewsSource": "InterMedia",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1180,5 +1180,5 @@
   "featCta": 248,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-29T06"
+  "lastAutoKey": "2026-12-29T07"
 }
