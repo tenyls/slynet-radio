@@ -1,6 +1,5 @@
 {
   "stations": [
-    "2d9dfa25-7379-460b-8cd0-fe163af26ebe",
     "948408f4-0060-44fa-a26c-bf313f6c774d",
     "ex-nightride-chillsynth",
     "de478916-6d8d-4997-9894-9d068bcf1857",
@@ -399,7 +398,8 @@
     "d848587e-0117-4ecb-8b0e-33dfb1a8acca",
     "be26f3f5-1ee1-4661-a3de-4544fc29e833",
     "c38cf023-4ba3-456c-8889-28357ba01b0e",
-    "1249399d-55fd-4b63-9f78-c7f2b4fbc743"
+    "1249399d-55fd-4b63-9f78-c7f2b4fbc743",
+    "1c3e8be2-5b14-4933-bad3-87cbc227cba4"
   ],
   "news": [
     "https://www.nme.com/news/music/check-out-chvrches-tender-single-overthinker-3974410?utm_source=rss&utm_medium=rss&utm_campaign=check-out-chvrches-tender-single-overthinker",
@@ -1183,5 +1183,5 @@
   "featCta": 252,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2026-12-29T20"
+  "lastAutoKey": "2026-12-29T21"
 }
