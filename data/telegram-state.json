@@ -1,6 +1,5 @@
 {
   "stations": [
-    "ex-record-techouse",
     "b2e362d0-b8e0-11e9-acb2-52543be04c81",
     "4694a5fd-c9e9-439d-94c6-c2aeb8f17171",
     "ex-record-trancehouse",
@@ -399,7 +398,8 @@
     "0b6cc5a0-f5a0-4a62-b128-e48153fd864c",
     "c29e0d15-ca39-447a-ae90-cb169712dfba",
     "f0d3b628-36eb-4ba2-acc6-73470d429717",
-    "1c2eb3a7-ea78-4caf-9900-916422aec119"
+    "1c2eb3a7-ea78-4caf-9900-916422aec119",
+    "4b473070-a3c2-41bd-8d98-c2db5f5954bc"
   ],
   "news": [
     "https://www.nme.com/news/music/jack-antonoff-criticises-ed-sheeran-amid-macklemore-controversy-stand-the-fuck-up-3974423?utm_source=rss&utm_medium=rss&utm_campaign=jack-antonoff-criticises-ed-sheeran-amid-macklemore-controversy-stand-the-fuck-up",
@@ -1186,5 +1186,5 @@
   "featCta": 256,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-30T20"
+  "lastAutoKey": "2026-12-30T21"
 }
