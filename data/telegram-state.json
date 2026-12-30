@@ -402,7 +402,6 @@
     "f0d3b628-36eb-4ba2-acc6-73470d429717"
   ],
   "news": [
-    "https://www.intermedia.ru/news/407729",
     "https://www.nme.com/news/music/jack-antonoff-criticises-ed-sheeran-amid-macklemore-controversy-stand-the-fuck-up-3974423?utm_source=rss&utm_medium=rss&utm_campaign=jack-antonoff-criticises-ed-sheeran-amid-macklemore-controversy-stand-the-fuck-up",
     "https://www.intermedia.ru/news/407731",
     "https://www.intermedia.ru/news/407733",
@@ -801,7 +800,8 @@
     "https://www.nme.com/news/music/harry-styles-shares-behind-the-scenes-film-berlin-berlin-making-of-album-3979999",
     "https://www.rollingstone.com/music/music-news/slayyyter-crank-breakdown-interview-1235684492/",
     "https://www.intermedia.ru/news/409055",
-    "https://www.nme.com/news/music/david-bowie-son-duncan-jones-shares-interview-father-really-like-3980034"
+    "https://www.nme.com/news/music/david-bowie-son-duncan-jones-shares-interview-father-really-like-3980034",
+    "https://www.billboard.com/music/chart-beat/madvillian-mf-doom-all-caps-chart-debut-avengers-doomsday-1236414958/"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 1,
-  "lastNewsSource": "NME",
+  "lastNewsSource": "Billboard",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1185,5 +1185,5 @@
   "featCta": 255,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-30T16"
+  "lastAutoKey": "2026-12-30T17"
 }
