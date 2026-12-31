@@ -402,7 +402,6 @@
     "8890f793-36f4-4218-8f53-3d34a75db66a"
   ],
   "news": [
-    "https://www.intermedia.ru/news/407733",
     "https://www.intermedia.ru/news/407732",
     "https://www.billboard.com/music/concerts/sam-fender-ticket-presale-newcastle-bot-attack-1236369500/",
     "https://www.billboard.com/music/pop/kevin-jonas-accidentally-sent-picture-penis-group-chat-1236369498/",
@@ -801,7 +800,8 @@
     "https://www.nme.com/news/music/david-bowie-son-duncan-jones-shares-interview-father-really-like-3980034",
     "https://www.billboard.com/music/chart-beat/madvillian-mf-doom-all-caps-chart-debut-avengers-doomsday-1236414958/",
     "https://www.intermedia.ru/news/409062",
-    "https://www.nme.com/news/music/adela-hits-out-invasive-fan-behaviour-strangers-turn-up-family-home-3980088"
+    "https://www.nme.com/news/music/adela-hits-out-invasive-fan-behaviour-strangers-turn-up-family-home-3980088",
+    "https://www.rollingstone.com/music/music-news/adela-beyonce-nasty-dirty-gross-video-1235684617/"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 1,
-  "lastNewsSource": "NME",
+  "lastNewsSource": "Rolling Stone",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1188,5 +1188,5 @@
   "featCta": 259,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-31T16"
+  "lastAutoKey": "2026-12-31T17"
 }
