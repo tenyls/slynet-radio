@@ -402,7 +402,6 @@
     "cbca0f46-ced9-4154-8157-c87039765207"
   ],
   "news": [
-    "https://www.intermedia.ru/news/407731",
     "https://www.intermedia.ru/news/407733",
     "https://www.intermedia.ru/news/407732",
     "https://www.billboard.com/music/concerts/sam-fender-ticket-presale-newcastle-bot-attack-1236369500/",
@@ -801,7 +800,8 @@
     "https://www.intermedia.ru/news/409055",
     "https://www.nme.com/news/music/david-bowie-son-duncan-jones-shares-interview-father-really-like-3980034",
     "https://www.billboard.com/music/chart-beat/madvillian-mf-doom-all-caps-chart-debut-avengers-doomsday-1236414958/",
-    "https://www.intermedia.ru/news/409062"
+    "https://www.intermedia.ru/news/409062",
+    "https://www.nme.com/news/music/adela-hits-out-invasive-fan-behaviour-strangers-turn-up-family-home-3980088"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 1,
-  "lastNewsSource": "InterMedia",
+  "lastNewsSource": "NME",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1187,5 +1187,5 @@
   "featCta": 258,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-31T11"
+  "lastAutoKey": "2026-12-31T12"
 }
