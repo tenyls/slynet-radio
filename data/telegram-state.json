@@ -402,7 +402,6 @@
     "21ab678c-ff19-4314-9969-165e15b4210d"
   ],
   "news": [
-    "https://www.nme.com/news/music/jack-antonoff-criticises-ed-sheeran-amid-macklemore-controversy-stand-the-fuck-up-3974423?utm_source=rss&utm_medium=rss&utm_campaign=jack-antonoff-criticises-ed-sheeran-amid-macklemore-controversy-stand-the-fuck-up",
     "https://www.intermedia.ru/news/407731",
     "https://www.intermedia.ru/news/407733",
     "https://www.intermedia.ru/news/407732",
@@ -801,7 +800,8 @@
     "https://www.rollingstone.com/music/music-news/slayyyter-crank-breakdown-interview-1235684492/",
     "https://www.intermedia.ru/news/409055",
     "https://www.nme.com/news/music/david-bowie-son-duncan-jones-shares-interview-father-really-like-3980034",
-    "https://www.billboard.com/music/chart-beat/madvillian-mf-doom-all-caps-chart-debut-avengers-doomsday-1236414958/"
+    "https://www.billboard.com/music/chart-beat/madvillian-mf-doom-all-caps-chart-debut-avengers-doomsday-1236414958/",
+    "https://www.intermedia.ru/news/409062"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 1,
-  "lastNewsSource": "Billboard",
+  "lastNewsSource": "InterMedia",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1186,5 +1186,5 @@
   "featCta": 256,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-31T06"
+  "lastAutoKey": "2026-12-31T07"
 }
