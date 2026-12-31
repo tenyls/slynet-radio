@@ -1173,18 +1173,18 @@
   "camIndex": 28,
   "vkVia": "link",
   "featRecent": [
-    "tracks",
     "exclusive",
     "tools",
     "rustore",
     "car",
     "viz",
     "history",
-    "country"
+    "country",
+    "bass"
   ],
-  "featStyle": 8,
-  "featCta": 256,
+  "featStyle": 1,
+  "featCta": 257,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-31T07"
+  "lastAutoKey": "2026-12-31T08"
 }
