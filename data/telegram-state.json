@@ -1175,18 +1175,18 @@
   "camIndex": 0,
   "vkVia": "link",
   "featRecent": [
-    "rustore",
     "car",
     "viz",
     "history",
     "country",
     "bass",
     "free",
-    "iphone"
+    "iphone",
+    "bigscreen"
   ],
-  "featStyle": 3,
-  "featCta": 259,
+  "featStyle": 4,
+  "featCta": 260,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2026-12-31T18"
+  "lastAutoKey": "2026-12-31T19"
 }
