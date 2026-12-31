@@ -1,6 +1,5 @@
 {
   "stations": [
-    "ex-record-trancehouse",
     "0db90d9a-4ecc-450c-b8fa-695405b24587",
     "e6bc48f7-7be2-11e9-aa30-52543be04c81",
     "ex-record-russianhits",
@@ -399,7 +398,8 @@
     "1c2eb3a7-ea78-4caf-9900-916422aec119",
     "4b473070-a3c2-41bd-8d98-c2db5f5954bc",
     "21ab678c-ff19-4314-9969-165e15b4210d",
-    "cbca0f46-ced9-4154-8157-c87039765207"
+    "cbca0f46-ced9-4154-8157-c87039765207",
+    "8890f793-36f4-4218-8f53-3d34a75db66a"
   ],
   "news": [
     "https://www.intermedia.ru/news/407733",
@@ -1187,5 +1187,5 @@
   "featCta": 258,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 2,
-  "lastAutoKey": "2026-12-31T12"
+  "lastAutoKey": "2026-12-31T13"
 }
