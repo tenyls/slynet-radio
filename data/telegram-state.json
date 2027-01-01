@@ -1,6 +1,5 @@
 {
   "stations": [
-    "960c6812-0601-11e8-ae97-52543be04c81",
     "32f2eb10-b498-4c85-96aa-7d9c266d9910",
     "ex-record-christmas-chill",
     "1fd1da76-f0a8-4dfc-a208-baa9755cff86",
@@ -399,7 +398,8 @@
     "ff25f556-1f64-4e7d-9c3f-68e51d3a43c3",
     "261bb8f7-70a7-4621-9ff2-fffc327f328a",
     "a781a6da-a41f-498d-92f5-aede46952d54",
-    "4e948485-984b-4ec3-9983-16e5d83c4b85"
+    "4e948485-984b-4ec3-9983-16e5d83c4b85",
+    "7b6aca3d-dfa3-47dd-9f57-820b04c3f339"
   ],
   "news": [
     "https://www.nme.com/news/film/robert-del-naja-massive-attack-life-support-film-soundtrack-kneecap-paul-weller-3974434?utm_source=rss&utm_medium=rss&utm_campaign=robert-del-naja-massive-attack-life-support-film-soundtrack-kneecap-paul-weller",
@@ -1192,5 +1192,5 @@
   "featCta": 264,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2027-01-01T20"
+  "lastAutoKey": "2027-01-01T21"
 }
