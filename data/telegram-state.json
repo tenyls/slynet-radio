@@ -1,6 +1,5 @@
 {
   "stations": [
-    "9cd72f5e-5395-4c61-a9a3-923a70cbffcb",
     "ex-record-techno",
     "960c6812-0601-11e8-ae97-52543be04c81",
     "32f2eb10-b498-4c85-96aa-7d9c266d9910",
@@ -399,7 +398,8 @@
     "5d2f37b8-b30a-43fc-9cb7-1cc17156fc4d",
     "42dde628-c031-4090-a586-23c32a73496b",
     "ff25f556-1f64-4e7d-9c3f-68e51d3a43c3",
-    "261bb8f7-70a7-4621-9ff2-fffc327f328a"
+    "261bb8f7-70a7-4621-9ff2-fffc327f328a",
+    "a781a6da-a41f-498d-92f5-aede46952d54"
   ],
   "news": [
     "https://www.billboard.com/music/pop/kevin-jonas-accidentally-sent-picture-penis-group-chat-1236369498/",
@@ -1190,5 +1190,5 @@
   "featCta": 262,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 3,
-  "lastAutoKey": "2027-01-01T12"
+  "lastAutoKey": "2027-01-01T13"
 }
