@@ -1,6 +1,5 @@
 {
   "stations": [
-    "1fd1da76-f0a8-4dfc-a208-baa9755cff86",
     "48c265ba-4102-4b16-95c1-a4f494bb48cd",
     "ex-nightride-spacesynth",
     "6973a0cb-0d2e-4329-abb5-92c153907504",
@@ -399,7 +398,8 @@
     "4e948485-984b-4ec3-9983-16e5d83c4b85",
     "7b6aca3d-dfa3-47dd-9f57-820b04c3f339",
     "d0d7af36-d5ce-480a-b35b-8adc648e2a37",
-    "e4b1547c-44c6-4136-9774-63dffcd9216a"
+    "e4b1547c-44c6-4136-9774-63dffcd9216a",
+    "5817a0cb-5418-4f00-adb6-31ea6aca63d9"
   ],
   "news": [
     "https://www.billboard.com/music/rock/kiss-two-part-end-of-the-road-documentary-final-tour-trailer-1236369517/",
@@ -1193,5 +1193,5 @@
   "featCta": 266,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2027-01-02T12"
+  "lastAutoKey": "2027-01-02T13"
 }
