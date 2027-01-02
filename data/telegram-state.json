@@ -402,7 +402,6 @@
     "e4b1547c-44c6-4136-9774-63dffcd9216a"
   ],
   "news": [
-    "https://www.intermedia.ru/news/407741",
     "https://www.billboard.com/music/rock/kiss-two-part-end-of-the-road-documentary-final-tour-trailer-1236369517/",
     "https://www.billboard.com/video/ezekiel-lewis-epic-records-finding-new-stars-on-the-record/",
     "https://www.intermedia.ru/news/407735",
@@ -801,7 +800,8 @@
     "https://www.nme.com/news/music/smashing-pumpkins-2027-my-chemical-romance-frank-iero-new-years-eve-show-3980122",
     "https://www.rollingstone.com/music/music-news/london-new-years-eve-dolly-parton-bonnie-tyler-tribute-1235687344/",
     "https://www.billboard.com/music/music-news/taylor-swift-surprise-appearance-new-years-rockin-eve-2027-1236415901/",
-    "https://www.intermedia.ru/news/409097"
+    "https://www.intermedia.ru/news/409097",
+    "https://www.nme.com/news/music/alicia-keys-to-return-as-host-of-2027-grammy-awards-3980142"
   ],
   "releases": [
     "1.0.6",
@@ -815,7 +815,7 @@
     "RU-2026-11-18"
   ],
   "askIndex": 1,
-  "lastNewsSource": "InterMedia",
+  "lastNewsSource": "NME",
   "lastReleaseAt": 1795034616608,
   "cams": [
     "1573776572",
@@ -1193,5 +1193,5 @@
   "featCta": 266,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2027-01-02T11"
+  "lastAutoKey": "2027-01-02T12"
 }
