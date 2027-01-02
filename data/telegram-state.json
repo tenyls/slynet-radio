@@ -1,6 +1,5 @@
 {
   "stations": [
-    "ex-record-christmas-chill",
     "1fd1da76-f0a8-4dfc-a208-baa9755cff86",
     "48c265ba-4102-4b16-95c1-a4f494bb48cd",
     "ex-nightride-spacesynth",
@@ -399,7 +398,8 @@
     "a781a6da-a41f-498d-92f5-aede46952d54",
     "4e948485-984b-4ec3-9983-16e5d83c4b85",
     "7b6aca3d-dfa3-47dd-9f57-820b04c3f339",
-    "d0d7af36-d5ce-480a-b35b-8adc648e2a37"
+    "d0d7af36-d5ce-480a-b35b-8adc648e2a37",
+    "e4b1547c-44c6-4136-9774-63dffcd9216a"
   ],
   "news": [
     "https://www.intermedia.ru/news/407741",
@@ -1192,5 +1192,5 @@
   "featCta": 265,
   "vkPhotoTry": "photos.getMessagesUploadServer 15: Access denied: group messages are disabled",
   "showIndex": 1,
-  "lastAutoKey": "2027-01-02T08"
+  "lastAutoKey": "2027-01-02T09"
 }
